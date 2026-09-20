@@ -1,4 +1,5 @@
 import Link from 'next/link';
+import Script from 'next/script';
 import Screen from '../../../components/common/Screen';
 import JsonFile from '../../../utils/servicesJson/file.json';
 
@@ -227,7 +228,11 @@ export default function GurgaonServicePage() {
 					</div>
 				</section>
 
-				<div dangerouslySetInnerHTML={{ __html: JSON.stringify(schema) }} />
+				<Script
+					id='gurgaon-schema'
+					type='application/ld+json'
+					dangerouslySetInnerHTML={{ __html: JSON.stringify(schema) }}
+				/>
 			</div>
 		</Screen>
 	);

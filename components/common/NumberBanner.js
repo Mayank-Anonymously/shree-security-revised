@@ -14,7 +14,7 @@ const NumberBanner = () => {
 								<div className='pbmit-ihbox-style-4'>
 									<div className='pbmit-ihbox-headingicon'>
 										<div className='pbmit-ihbox-contents'>
-											<h4 className='pbmit-heading'>Let’s Work Together</h4>
+											<h4 className='pbmit-heading'>Get a Free Site Survey</h4>
 											<h2 className='pbmit-title '>
 												<a
 													href='tel:+919015704448'
@@ -36,8 +36,10 @@ const NumberBanner = () => {
 												</a>
 											</h2>
 											<div className='pbmit-heading-desc'>
-												What are you waiting for to register and start
-												<br /> this new adventure?
+												Protect your property with trusted CCTV, access control,
+												and alarm
+												<br /> solutions designed for homes, businesses, and
+												institutions.
 											</div>
 										</div>
 									</div>

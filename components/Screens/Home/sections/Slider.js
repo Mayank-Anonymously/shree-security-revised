@@ -22,7 +22,6 @@ const slides = [
 		description:
 			'Stay in control with our smart CCTV systems that offer 24/7 live monitoring, motion detection, and instant alerts — accessible from anywhere.',
 		image: '/images/slider1-img2.jpg',
-
 		videoIcon: '/images/monitoring-video-icon.png',
 	},
 	{
@@ -63,7 +62,6 @@ const SliderComponent = () => {
 								alignItems: 'center',
 								justifyContent: 'center',
 							}}>
-							{/* Overlay */}
 							<div
 								style={{
 									position: 'absolute',
@@ -76,7 +74,6 @@ const SliderComponent = () => {
 								}}
 							/>
 
-							{/* Content */}
 							<div
 								style={{
 									position: 'relative',
@@ -103,18 +100,19 @@ const SliderComponent = () => {
 										gap: '20px',
 										flexWrap: 'wrap',
 									}}>
-									<button
+									<a
+										href='#contact-form'
 										style={{
 											padding: '12px 30px',
 											backgroundColor: '#007BFF',
-											border: 'none',
 											borderRadius: '4px',
 											color: '#fff',
 											fontSize: '1rem',
-											cursor: 'pointer',
+											display: 'inline-block',
+											textDecoration: 'none',
 										}}>
-										Contact Now
-									</button>
+										Get a Free Quote in 30 Minutes
+									</a>
 								</div>
 							</div>
 						</div>

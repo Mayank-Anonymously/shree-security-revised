@@ -1,6 +1,8 @@
 import Link from 'next/link';
+import Script from 'next/script';
 import { notFound } from 'next/navigation';
 import Screen from '../../../components/common/Screen';
+import LeadForm from '../../../components/common/LeadForm';
 import JsonFile from '../../../utils/servicesJson/file.json';
 
 const serviceCities = ['Noida', 'Gurgaon', 'Faridabad'];
@@ -231,12 +233,22 @@ export default async function ServiceDetailPage({ params }) {
 										Request consultation
 									</Link>
 								</aside>
+								<div className='mt-4'>
+									<LeadForm
+										title='Get a Free Quote in 30 Minutes'
+										subtitle='Share your city, service, and property details to receive a fast recommendation and pricing estimate.'
+									/>
+								</div>
 							</div>
 						</div>
 					</div>
 				</section>
 
-				<div dangerouslySetInnerHTML={{ __html: JSON.stringify(schema) }} />
+				<Script
+					id='service-schema'
+					type='application/ld+json'
+					dangerouslySetInnerHTML={{ __html: JSON.stringify(schema) }}
+				/>
 			</div>
 		</Screen>
 	);

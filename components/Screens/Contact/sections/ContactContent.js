@@ -1,5 +1,6 @@
 'use client';
 import React from 'react';
+import Script from 'next/script';
 import InfoBox from './Infobox';
 import ContactForm from './ContactForm';
 import MapEmbed from './EmbedMap';
@@ -26,7 +27,8 @@ const schema = {
 const ContactContent = () => {
 	return (
 		<div className='page-content'>
-			<script
+			<Script
+				id='contact-schema'
 				type='application/ld+json'
 				dangerouslySetInnerHTML={{ __html: JSON.stringify(schema) }}
 			/>
