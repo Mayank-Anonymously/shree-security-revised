@@ -43,9 +43,10 @@ const Whychooseus = () => {
 								</h2>
 								<div className='pbmit-heading-desc'>
 									With 12+ years of hands-on experience, fast site visits, and
-									reliable hardware partnerships, we design security systems that
-									protect entrances, assets, and daily operations with HD video,
-									night vision, access control, and real-time mobile monitoring.
+									reliable hardware partnerships, we design security systems
+									that protect entrances, assets, and daily operations with HD
+									video, night vision, access control, and real-time mobile
+									monitoring.
 								</div>
 							</div>
 
@@ -71,13 +72,17 @@ const Whychooseus = () => {
 								<div className='col-md-6'>
 									<div className='bg-light rounded-3 p-3 h-100'>
 										<strong>Free Survey</strong>
-										<p className='mb-0 text-muted'>Site review + recommendation</p>
+										<p className='mb-0 text-muted'>
+											Site review + recommendation
+										</p>
 									</div>
 								</div>
 							</div>
 
 							{bars.map((bar, idx) => (
-								<div className='progressbar' key={idx}>
+								<div
+									className='progressbar'
+									key={idx}>
 									<span className='progress-label'>{bar.label}</span>
 									<div className='progress progress-lg progress-percent-bg'>
 										<div
@@ -90,8 +95,7 @@ const Whychooseus = () => {
 											aria-valuenow={bar.value}
 											aria-valuemin='0'
 											aria-valuemax='100'
-											style={{ width: `${bar.value}%` }}
-										>
+											style={{ width: `${bar.value}%` }}>
 											<span className='progress-percent'>{bar.value}%</span>
 										</div>
 									</div>

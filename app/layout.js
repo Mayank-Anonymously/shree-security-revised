@@ -15,6 +15,7 @@ const geistMono = Geist_Mono({
 const gaMeasurementId = process.env.NEXT_PUBLIC_GA_ID || 'G-23SSMCFYMS';
 const googleAdsId = process.env.NEXT_PUBLIC_GA_ADS_ID || 'AW-16712967012';
 const gtmId = process.env.NEXT_PUBLIC_GTM_ID || '';
+const googleTagId = 'GT-P366M2NQ';
 
 export const metadata = {
 	metadataBase: new URL('https://www.shreesecuritycamera.com'),
@@ -74,6 +75,10 @@ export default function RootLayout({ children }) {
 				) : null}
 				<Script
 					strategy='afterInteractive'
+					src={`https://www.googletagmanager.com/gtm.js?id=${googleTagId}`}
+				/>
+				<Script
+					strategy='afterInteractive'
 					type='text/javascript'
 					src='https://widget.trustpilot.com/bootstrap/v5/tp.widget.bootstrap.min.js'
 				/>
@@ -92,6 +97,7 @@ export default function RootLayout({ children }) {
 						__html: `window.dataLayer = window.dataLayer || [];
 							function gtag(){window.dataLayer.push(arguments);}
 							gtag('js', new Date());
+							gtag('config', '${googleTagId}');
 							gtag('config', '${gaMeasurementId}');
 							gtag('config', '${googleAdsId}');`,
 					}}
