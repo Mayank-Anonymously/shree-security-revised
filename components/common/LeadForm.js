@@ -1,6 +1,7 @@
 'use client';
 
 import { useState } from 'react';
+import PhoneCallLink from './PhoneCallLink';
 
 const initialValues = {
 	name: '',
@@ -62,16 +63,14 @@ const LeadForm = ({
 			} else {
 				setStatus({
 					type: 'error',
-					message:
-						'Something went wrong. Please call us directly on +91 9015704448.',
+					message: 'Something went wrong. Please call us directly.',
 				});
 			}
 		} catch (error) {
 			console.error(error);
 			setStatus({
 				type: 'error',
-				message:
-					'Something went wrong. Please call us directly on +91 9015704448.',
+				message: 'Something went wrong. Please call us directly.',
 			});
 		} finally {
 			setIsSubmitting(false);
@@ -170,6 +169,14 @@ const LeadForm = ({
 					<div
 						className={`col-12 mt-2 ${status.type === 'success' ? 'text-success' : 'text-danger'}`}>
 						{status.message}
+						{status.type === 'error' && (
+							<>
+								{' '}
+								<PhoneCallLink className='text-danger fw-bold'>
+									Call +91 9015704448
+								</PhoneCallLink>
+							</>
+						)}
 					</div>
 				)}
 			</form>

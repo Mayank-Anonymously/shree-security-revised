@@ -1,5 +1,6 @@
 import Link from 'next/link';
 import Screen from '../../../../components/common/Screen';
+import PhoneCallLink from '../../../../components/common/PhoneCallLink';
 
 export const metadata = {
 	title: 'CCTV Camera Installation in Noida | Shree Security Camera',
@@ -89,7 +90,9 @@ export default function NoidaCctvPage() {
 									<p className='text-muted mb-2'>
 										Same-day site visit available.
 									</p>
-									<p className='fw-bold mb-1'>+91 9015704448</p>
+									<p className='fw-bold mb-1'>
+										<PhoneCallLink>+91 9015704448</PhoneCallLink>
+									</p>
 									<p className='mb-3'>support@shreesecuritycamera.com</p>
 									<Link
 										href='/contact-us'

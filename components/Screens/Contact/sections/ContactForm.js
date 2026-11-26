@@ -28,6 +28,11 @@ const ContactForm = () => {
 			.then((response) => {
 				if (response?.baseResponse?.status === 1) {
 					setSuccess(true);
+					if (typeof window.gtag === 'function') {
+						window.gtag('event', 'conversion', {
+							send_to: 'AW-16712967012/Jtl3CIL-rr8dEOTGrqE-',
+						});
+					}
 					window.open(
 						`https://wa.me/+919015704448?text=${encodeURIComponent(message)}!`,
 						'__blank',

@@ -1,5 +1,6 @@
 import Link from 'next/link';
 import Screen from '../../../../components/common/Screen';
+import PhoneCallLink from '../../../../components/common/PhoneCallLink';
 
 export const metadata = {
 	title: 'CCTV Installation in Gurgaon | Security Camera System Installer',
@@ -62,7 +63,9 @@ export default function GurgaonCctvPage() {
 							<div className='col-lg-4'>
 								<aside className='bg-light rounded-4 p-4 shadow-sm'>
 									<h3 className='h4 mb-3'>Book a visit</h3>
-									<p className='fw-bold mb-2'>+91 9015704448</p>
+									<p className='fw-bold mb-2'>
+										<PhoneCallLink>+91 9015704448</PhoneCallLink>
+									</p>
 									<p className='text-muted mb-3'>
 										Free consultation for CCTV and access control projects.
 									</p>

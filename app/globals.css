@@ -10399,3 +10399,84 @@ ul,
 li {
 	text-decoration: none !important;
 }
+
+.contact-actions-spacer {
+	display: none;
+}
+
+.floating-contact-container {
+	position: fixed;
+	right: 30px;
+	bottom: 24px;
+	z-index: 9999;
+	display: flex;
+	flex-direction: column;
+	gap: 10px;
+}
+
+.floating-contact-container .floating-btn {
+	width: 220px;
+	min-height: 52px;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	gap: 10px;
+	border: 1px solid rgba(255, 255, 255, 0.2);
+	border-radius: 8px;
+	color: #fff;
+	text-decoration: none;
+	font-weight: 700;
+	box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+	transition: all 0.3s ease;
+}
+
+.floating-contact-container .whatsapp-btn {
+	background: #128c7e;
+}
+
+.floating-contact-container .call-btn {
+	background: #14193c;
+}
+
+.floating-contact-container .floating-btn:hover,
+.floating-contact-container .floating-btn:focus-visible {
+	color: #fff;
+	transform: translateY(-2px);
+	box-shadow: 0 8px 25px rgba(0, 0, 0, 0.3);
+}
+
+.floating-contact-container .call-number {
+	font-size: 13px;
+	font-weight: 500;
+}
+
+@media (max-width: 767px) {
+	.contact-actions-spacer {
+		display: block;
+		height: calc(68px + env(safe-area-inset-bottom));
+	}
+
+	.floating-contact-container {
+		right: 0;
+		bottom: 0;
+		left: 0;
+		display: grid;
+		grid-template-columns: 1fr 1fr;
+		gap: 8px;
+		padding: 10px 12px calc(10px + env(safe-area-inset-bottom));
+		background: #fff;
+		box-shadow: 0 -3px 16px rgba(20, 25, 60, 0.16);
+	}
+
+	.floating-contact-container .floating-btn {
+		width: 100%;
+		min-width: 0;
+		min-height: 48px;
+		gap: 7px;
+		font-size: 14px;
+	}
+
+	.floating-contact-container .call-number {
+		display: none;
+	}
+}

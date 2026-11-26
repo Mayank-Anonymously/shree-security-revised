@@ -1,5 +1,6 @@
 import Link from 'next/link';
 import Screen from '../../../../components/common/Screen';
+import PhoneCallLink from '../../../../components/common/PhoneCallLink';
 
 export const metadata = {
 	title: 'School Security System in Faridabad | CCTV & Access Control',
@@ -61,7 +62,9 @@ export default function FaridabadSchoolSecurityPage() {
 							<div className='col-lg-4'>
 								<aside className='bg-light rounded-4 p-4 shadow-sm'>
 									<h3 className='h4 mb-3'>Need a school plan?</h3>
-									<p className='fw-bold mb-2'>+91 9015704448</p>
+									<p className='fw-bold mb-2'>
+										<PhoneCallLink>+91 9015704448</PhoneCallLink>
+									</p>
 									<p className='text-muted mb-3'>
 										Our team can design a security setup for your campus and
 										staff entry points.

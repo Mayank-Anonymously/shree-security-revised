@@ -1,5 +1,6 @@
 import Script from 'next/script';
 import { Geist, Geist_Mono } from 'next/font/google';
+import FloatingContactButtons from '../components/common/FloatingContactButtons';
 import './globals.css';
 
 const geistSans = Geist({
@@ -151,6 +152,7 @@ export default function RootLayout({ children }) {
 					</noscript>
 				) : null}
 				{children}
+				<FloatingContactButtons />
 			</body>
 		</html>
 	);

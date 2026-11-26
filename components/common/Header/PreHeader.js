@@ -1,4 +1,6 @@
 import React from 'react';
+import PhoneCallLink from '../PhoneCallLink';
+
 const PreHeader = () => (
 	<div className='pbmit-pre-header-wrapper pbmit-bg-color-blackish'>
 		<div className='container'>
@@ -18,7 +20,10 @@ const PreHeader = () => (
 							Savarkar Block, Block S1, Shakarpur, Delhi, 110092, India
 						</li>
 						<li>
-							<i className='fa fa-phone'></i> +91 9015704448
+							<i className='fa fa-phone'></i>{' '}
+							<PhoneCallLink className='text-decoration-none text-white'>
+								Call now: +91 9015704448
+							</PhoneCallLink>
 						</li>
 					</ul>
 				</div>

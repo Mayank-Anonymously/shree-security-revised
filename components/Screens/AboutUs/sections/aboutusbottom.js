@@ -1,4 +1,5 @@
 import React from 'react';
+import PhoneCallLink from '../../../common/PhoneCallLink';
 
 const Aboutusbottom = () => {
 	return (
@@ -32,7 +33,9 @@ const Aboutusbottom = () => {
 										<div className='pbmit-ihbox-box'>
 											<h2 className='pbmit-title'>
 												<span className='pbmit-globalcolor'>Call Now : </span>
-												(866) 785-0994
+												<PhoneCallLink className='text-decoration-none'>
+													+91 9015704448
+												</PhoneCallLink>
 											</h2>
 											<div className='pbmit-heading-desc'>
 												Same-Day Appointments Available

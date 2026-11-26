@@ -4,6 +4,7 @@ import Script from 'next/script';
 import InfoBox from './Infobox';
 import ContactForm from './ContactForm';
 import MapEmbed from './EmbedMap';
+import PhoneCallLink from '../../../common/PhoneCallLink';
 
 const schema = {
 	'@context': 'https://schema.org',
@@ -49,24 +50,9 @@ const ContactContent = () => {
 							title='Call Us'>
 							<p>
 								Mobile:{' '}
-								<a
-									href='tel:+919015704448'
-									className='text-decoration-none text-black'
-									onClick={(e) => {
-										e.preventDefault();
-										if (typeof window !== 'undefined' && window.gtag) {
-											window.gtag('event', 'conversion', {
-												send_to: 'AW-16712967012/Jtl3CIL-rr8dEOTGrqE-',
-												event_callback: function () {
-													window.location = 'tel:+919015704448';
-												},
-											});
-										} else {
-											window.location = 'tel:+919015704448';
-										}
-									}}>
+								<PhoneCallLink className='text-decoration-none text-black'>
 									+91-9015704448
-								</a>
+								</PhoneCallLink>
 							</p>
 						</InfoBox>
 						<InfoBox
@@ -114,24 +100,9 @@ const ContactContent = () => {
 									nearby areas?
 								</p>
 								<p className='mb-2'>
-									<a
-										href='tel:+919015704448'
-										className='text-decoration-none text-black fw-bold'
-										onClick={(e) => {
-											e.preventDefault();
-											if (typeof window !== 'undefined' && window.gtag) {
-												window.gtag('event', 'conversion', {
-													send_to: 'AW-16712967012/Jtl3CIL-rr8dEOTGrqE-',
-													event_callback: function () {
-														window.location = 'tel:+919015704448';
-													},
-												});
-											} else {
-												window.location = 'tel:+919015704448';
-											}
-										}}>
+									<PhoneCallLink className='text-decoration-none text-black fw-bold'>
 										+91-9015704448
-									</a>
+									</PhoneCallLink>
 								</p>
 								<p className='mb-0'>
 									<a

@@ -1,4 +1,5 @@
 import React from 'react';
+import PhoneCallLink from './PhoneCallLink';
 
 const Footer = () => {
 	return (
@@ -18,7 +19,9 @@ const Footer = () => {
 											Shakarpur, Delhi, 110092, India
 										</div>
 										<div className='pbmit-contact-widget-line pbmit-contact-widget-phone'>
-											+91 9015704448
+											<PhoneCallLink className='text-decoration-none text-black'>
+												Call now: +91 9015704448
+											</PhoneCallLink>
 										</div>
 										<div className='pbmit-contact-widget-line pbmit-contact-widget-email'>
 											<a href='mailto:support@shreesecuritycamera.com'>

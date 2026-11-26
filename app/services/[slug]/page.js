@@ -3,6 +3,7 @@ import Script from 'next/script';
 import { notFound } from 'next/navigation';
 import Screen from '../../../components/common/Screen';
 import LeadForm from '../../../components/common/LeadForm';
+import PhoneCallLink from '../../../components/common/PhoneCallLink';
 import JsonFile from '../../../utils/servicesJson/file.json';
 
 const serviceCities = ['Noida', 'Gurgaon', 'Faridabad'];
@@ -225,7 +226,9 @@ export default async function ServiceDetailPage({ params }) {
 										Call us for a same-day site assessment and customized
 										security plan.
 									</p>
-									<p className='fw-bold mb-2'>+91 9015704448</p>
+									<p className='fw-bold mb-2'>
+										<PhoneCallLink>+91 9015704448</PhoneCallLink>
+									</p>
 									<p className='mb-3'>Support@shreesecuritycamera.com</p>
 									<Link
 										href='/contact-us'

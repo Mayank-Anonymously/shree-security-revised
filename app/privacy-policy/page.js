@@ -1,5 +1,6 @@
 import Screen from '../../components/common/Screen';
 import TitleBar from '../../components/common/TitleBar';
+import PhoneCallLink from '../../components/common/PhoneCallLink';
 
 export const metadata = {
 	title: 'Privacy Policy | Shree Security Camera',
@@ -129,7 +130,10 @@ export default function PrivacyPolicy() {
 										contact us at:
 									</p>
 									<ul>
-										<li>Phone: +91 9015704448</li>
+										<li>
+											Phone:{' '}
+											<PhoneCallLink>+91 9015704448</PhoneCallLink>
+										</li>
 										<li>Email: support@shreesecuritycamera.com</li>
 										<li>
 											Address: A-146 Top Floor, Veer Savarkar Block, Shakarpur,

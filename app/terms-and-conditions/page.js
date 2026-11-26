@@ -1,5 +1,6 @@
 import Screen from '../../components/common/Screen';
 import TitleBar from '../../components/common/TitleBar';
+import PhoneCallLink from '../../components/common/PhoneCallLink';
 
 export const metadata = {
 	title: 'Terms & Conditions | Shree Security Camera',
@@ -111,7 +112,8 @@ export default function TermsPage() {
 									<h2>11. Contact</h2>
 									<p>
 										If you have questions about these terms, contact us at
-										support@shreesecuritycamera.com or +91 9015704448.
+										support@shreesecuritycamera.com or{' '}
+										<PhoneCallLink>+91 9015704448</PhoneCallLink>.
 									</p>
 
 									<p className='text-muted small'>
