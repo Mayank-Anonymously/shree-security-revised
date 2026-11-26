@@ -15,7 +15,6 @@ const geistMono = Geist_Mono({
 const gaMeasurementId = process.env.NEXT_PUBLIC_GA_ID || 'G-23SSMCFYMS';
 const googleAdsId = process.env.NEXT_PUBLIC_GA_ADS_ID || 'AW-16712967012';
 const gtmId = process.env.NEXT_PUBLIC_GTM_ID || '';
-const googleTagId = 'GT-P366M2NQ';
 
 export const metadata = {
 	metadataBase: new URL('https://www.shreesecuritycamera.com'),
@@ -75,7 +74,7 @@ export default function RootLayout({ children }) {
 				) : null}
 				<Script
 					strategy='afterInteractive'
-					src={`https://www.googletagmanager.com/gtm.js?id=${googleTagId}`}
+					src='https://www.googletagmanager.com/gtm.js?id=GT-P366M2NQ'
 				/>
 				<Script
 					strategy='afterInteractive'
@@ -95,11 +94,13 @@ export default function RootLayout({ children }) {
 					strategy='afterInteractive'
 					dangerouslySetInnerHTML={{
 						__html: `window.dataLayer = window.dataLayer || [];
-							function gtag(){window.dataLayer.push(arguments);}
+							function gtag(){dataLayer.push(arguments);}
 							gtag('js', new Date());
-							gtag('config', '${googleTagId}');
 							gtag('config', '${gaMeasurementId}');
-							gtag('config', '${googleAdsId}');`,
+							gtag('config', '${googleAdsId}');
+							gtag('config', '${googleAdsId}/Jtl3CIL-rr8dEOTGrqE-', {
+								'phone_conversion_number': '9015704448'
+							});`,
 					}}
 				/>
 				<Script
@@ -119,7 +120,7 @@ export default function RootLayout({ children }) {
 								return false;
 							}
 							window.gtag('event', 'conversion', {
-								'send_to': '${googleAdsId}/57KYCMvIztcZEOTGrqE-',
+								'send_to': '${googleAdsId}/Jtl3CIL-rr8dEOTGrqE-',
 								'event_callback': callback
 							});
 							return false;

@@ -56,7 +56,7 @@ const ContactContent = () => {
 										e.preventDefault();
 										if (typeof window !== 'undefined' && window.gtag) {
 											window.gtag('event', 'conversion', {
-												send_to: 'AW-16712967012/57KYCMvIztcZEOTGrqE-',
+												send_to: 'AW-16712967012/Jtl3CIL-rr8dEOTGrqE-',
 												event_callback: function () {
 													window.location = 'tel:+919015704448';
 												},
@@ -121,7 +121,7 @@ const ContactContent = () => {
 											e.preventDefault();
 											if (typeof window !== 'undefined' && window.gtag) {
 												window.gtag('event', 'conversion', {
-													send_to: 'AW-16712967012/57KYCMvIztcZEOTGrqE-',
+													send_to: 'AW-16712967012/Jtl3CIL-rr8dEOTGrqE-',
 													event_callback: function () {
 														window.location = 'tel:+919015704448';
 													},
