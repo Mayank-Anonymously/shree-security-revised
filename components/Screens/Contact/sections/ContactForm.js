@@ -1,6 +1,5 @@
 'use client';
-import React, { useState } from 'react';
-import { HOST } from '../../../../utils/static';
+import { useState } from 'react';
 
 const ContactForm = () => {
 	const [name, setName] = useState('');
@@ -8,43 +7,42 @@ const ContactForm = () => {
 	const [number, setNumber] = useState('');
 	const [message, setMessage] = useState('');
 	const [success, setSuccess] = useState();
+	const [isSubmitting, setIsSubmitting] = useState(false);
 
-	const sendQuery = (e) => {
+	const sendQuery = async (e) => {
 		e.preventDefault();
+		setIsSubmitting(true);
+		setSuccess(undefined);
 
-		const options = {
-			method: 'POST',
-			headers: { 'Content-Type': 'application/json' },
-			body: JSON.stringify({
-				name: name,
-				email: email,
-				number: number,
-				query: message, // sending message as the main query
-			}),
-		};
-
-		fetch('/api/query', options)
-			.then((response) => response.json())
-			.then((response) => {
-				if (response?.baseResponse?.status === 1) {
-					setSuccess(true);
-					if (typeof window.gtag === 'function') {
-						window.gtag('event', 'conversion', {
-							send_to: 'AW-16712967012/Jtl3CIL-rr8dEOTGrqE-',
-						});
-					}
-					window.open(
-						`https://wa.me/+919015704448?text=${encodeURIComponent(message)}!`,
-						'__blank',
-					);
-				} else {
-					setSuccess(false);
-				}
-			})
-			.catch((err) => {
-				console.error(err);
-				setSuccess(false);
+		try {
+			const response = await fetch('/api/query', {
+				method: 'POST',
+				headers: { 'Content-Type': 'application/json' },
+				body: JSON.stringify({ name, email, number, query: message }),
 			});
+			const result = await response.json();
+
+			if (!response.ok || !result?.ok) {
+				setSuccess(false);
+				return;
+			}
+
+			setSuccess(true);
+			if (typeof window.gtag === 'function') {
+				window.gtag('event', 'conversion', {
+					send_to: 'AW-16712967012/Jtl3CIL-rr8dEOTGrqE-',
+				});
+			}
+			setName('');
+			setEmail('');
+			setNumber('');
+			setMessage('');
+		} catch (error) {
+			console.error(error);
+			setSuccess(false);
+		} finally {
+			setIsSubmitting(false);
+		}
 	};
 
 	return (
@@ -56,33 +54,42 @@ const ContactForm = () => {
 				id='contact-form'>
 				<div className='row'>
 					<div className='col-sm-6'>
+						<label className='form-label' htmlFor='contact-name'>Name</label>
 						<input
+							id='contact-name'
 							type='text'
 							className='form-control'
 							placeholder='Name'
 							name='name'
+							autoComplete='name'
 							required
 							value={name}
 							onChange={(e) => setName(e.target.value)}
 						/>
 					</div>
 					<div className='col-sm-6'>
+						<label className='form-label' htmlFor='contact-email'>Email</label>
 						<input
+							id='contact-email'
 							type='email'
 							className='form-control'
 							placeholder='Email'
 							name='email'
+							autoComplete='email'
 							required
 							value={email}
 							onChange={(e) => setEmail(e.target.value)}
 						/>
 					</div>
 					<div className='col-sm-6'>
+						<label className='form-label' htmlFor='contact-phone'>Phone</label>
 						<input
+							id='contact-phone'
 							type='tel'
 							className='form-control'
 							placeholder='Phone'
 							name='phone'
+							autoComplete='tel'
 							required
 							value={number}
 							onChange={(e) => setNumber(e.target.value)}
@@ -90,7 +97,9 @@ const ContactForm = () => {
 					</div>
 
 					<div className='col-sm-12'>
+						<label className='form-label' htmlFor='contact-message'>How can we help?</label>
 						<textarea
+							id='contact-message'
 							name='message'
 							cols='40'
 							rows='10'
@@ -104,18 +113,21 @@ const ContactForm = () => {
 					<div className='col-sm-12'>
 						<button
 							className='pbmit-btn'
-							type='submit'>
-							<span className='pbmit-button-text'>Submit</span>
+							type='submit'
+							disabled={isSubmitting}>
+							<span className='pbmit-button-text'>
+								{isSubmitting ? 'Sending...' : 'Send message'}
+							</span>
 						</button>
 					</div>
 					{success && (
 						<div className='col-12 mt-3 text-success'>
-							✅ Message sent successfully!
+							Message sent. Thank you for getting in touch.
 						</div>
 					)}
 					{success === false && (
 						<div className='col-12 mt-3 text-danger'>
-							❌ Failed to send message. Please try again.
+							We couldn’t send your message. Please try again or call +91 9015704448.
 						</div>
 					)}
 				</div>

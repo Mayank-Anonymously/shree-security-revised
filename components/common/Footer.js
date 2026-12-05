@@ -1,4 +1,5 @@
 import React from 'react';
+import Link from 'next/link';
 import PhoneCallLink from './PhoneCallLink';
 
 const Footer = () => {
@@ -38,67 +39,67 @@ const Footer = () => {
 									<div className='textwidget'>
 										<ul>
 											<li>
-												<a
+												<Link
 													className='text-decoration-none text-black'
 													href='/services/cctv-installation'>
 													CCTV Camera Installation
-												</a>
+												</Link>
 											</li>
 											<li>
-												<a
+												<Link
 													className='text-decoration-none text-black'
 													href='/services/electronic-door-lock'>
 													Electronic Door Lock
-												</a>
+												</Link>
 											</li>
 											<li>
-												<a
+												<Link
 													className='text-decoration-none text-black'
 													href='/services/biometric-machine'>
 													Biometric &amp; Access Control System
-												</a>
+												</Link>
 											</li>
 											<li>
-												<a
+												<Link
 													className='text-decoration-none text-black'
 													href='/services/video-door-phone'>
 													Video Door Phone
-												</a>
+												</Link>
 											</li>
 											<li>
-												<a
+												<Link
 													className='text-decoration-none text-black'
 													href='/services/security-alarm-panel'>
 													Security Alarm &amp; Fire Alarm
-												</a>
+												</Link>
 											</li>
 											<li>
-												<a
+												<Link
 													className='text-decoration-none text-black'
 													href='/services/delhi'>
 													Delhi Security Cameras
-												</a>
+												</Link>
 											</li>
 											<li>
-												<a
+												<Link
 													className='text-decoration-none text-black'
 													href='/services/noida'>
 													Noida Security Cameras
-												</a>
+												</Link>
 											</li>
 											<li>
-												<a
+												<Link
 													className='text-decoration-none text-black'
 													href='/services/gurgaon'>
 													Gurgaon Security Cameras
-												</a>
+												</Link>
 											</li>
 											<li>
-												<a
+												<Link
 													className='text-decoration-none text-black'
 													href='/services/faridabad'>
 													Faridabad Security Cameras
-												</a>
+												</Link>
 											</li>
 										</ul>
 									</div>
@@ -110,34 +111,34 @@ const Footer = () => {
 									<h2 className='widget-title'>Our pages</h2>
 									<ul>
 										<li>
-											<a href='/'>Home</a>
+											<Link href='/'>Home</Link>
 										</li>
 										<li>
-											<a href='/about-us'>About</a>
+											<Link href='/about-us'>About</Link>
 										</li>
 										<li>
-											<a href='/services'>All Services</a>
+											<Link href='/services'>All Services</Link>
 										</li>
 										<li>
-											<a href='/privacy-policy'>Privacy Policy</a>
+											<Link href='/privacy-policy'>Privacy Policy</Link>
 										</li>
 										<li>
-											<a href='/terms-and-conditions'>Terms &amp; Conditions</a>
+											<Link href='/terms-and-conditions'>Terms &amp; Conditions</Link>
 										</li>
 										<li>
-											<a href='/services/delhi'>Delhi</a>
+											<Link href='/services/delhi'>Delhi</Link>
 										</li>
 										<li>
-											<a href='/services/noida'>Noida</a>
+											<Link href='/services/noida'>Noida</Link>
 										</li>
 										<li>
-											<a href='/services/gurgaon'>Gurgaon</a>
+											<Link href='/services/gurgaon'>Gurgaon</Link>
 										</li>
 										<li>
-											<a href='/services/faridabad'>Faridabad</a>
+											<Link href='/services/faridabad'>Faridabad</Link>
 										</li>
 										<li>
-											<a href='/contact-us'>Contact us</a>
+											<Link href='/contact-us'>Contact us</Link>
 										</li>
 									</ul>
 								</div>
@@ -145,30 +146,14 @@ const Footer = () => {
 
 							<div className='pbmit-footer-widget-col-3 col-md-6 col-lg-3'>
 								<div className='widget'>
-									<h2 className='widget-title'>Opening Hours</h2>
-									<ul className='pbmit-timelist-list'>
-										<li>
-											<span className='pbmit-timelist-li-title'>Monday</span>
-											<span className='pbmit-timeline-timming'> 8am - 2pm</span>
-										</li>
-										<li>
-											<span className='pbmit-timelist-li-title'>Tuesday</span>
-											<span className='pbmit-timeline-timming'>
-												{' '}
-												10am - 4pm
-											</span>
-										</li>
-										<li>
-											<span className='pbmit-timelist-li-title'>Wednesday</span>
-											<span className='pbmit-timeline-timming'>
-												{' '}
-												11am - 4pm
-											</span>
-										</li>
-										<li>
-											<span>* Close on public holidays</span>
-										</li>
-									</ul>
+									<h2 className='widget-title'>Need assistance?</h2>
+									<p>
+										Call or email us with your location and the type of security
+										system you are considering. We serve Delhi NCR.
+									</p>
+									<PhoneCallLink className='text-decoration-none text-black fw-bold'>
+										+91 9015704448
+									</PhoneCallLink>
 								</div>
 							</div>
 						</div>
@@ -181,8 +166,7 @@ const Footer = () => {
 							<div className='row'>
 								<div className='col-md-12'>
 									<div className='pbmit-footer-copyright-text-area'>
-										© Copyright 2026 The <a href='/'>Shree Security Camera</a>{' '}
-										All Rights Reserved.
+										© 2026 <Link href='/'>Shree Security Camera</Link>. All rights reserved.
 									</div>
 								</div>
 							</div>

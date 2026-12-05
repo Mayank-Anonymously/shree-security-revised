@@ -5,7 +5,7 @@ import PhoneCallLink from '../../../../components/common/PhoneCallLink';
 export const metadata = {
 	title: 'Video Door Phone in Faridabad | Smart Door Intercom System',
 	description:
-		'Install a video door phone in Faridabad for secure entry management and remote visitor communication. Same-day consultation available.',
+		'Install a video door phone in Faridabad for visitor screening and convenient entry communication at homes, apartments and business premises.',
 	alternates: {
 		canonical:
 			'https://www.shreesecuritycamera.com/services/faridabad/video-door-phone',
@@ -66,7 +66,7 @@ export default function FaridabadVideoDoorPhonePage() {
 										<PhoneCallLink>+91 9015704448</PhoneCallLink>
 									</p>
 									<p className='text-muted mb-3'>
-										Same-day assessment and pricing available.
+										Ask about a site assessment and suitable system options.
 									</p>
 									<Link
 										href='/contact-us'

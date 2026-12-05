@@ -8,7 +8,7 @@ const Howwework = () => {
 					<div className='pbmit-heading-subheading text-global text-white text-center'>
 						<h4 className='pbmit-subtitle'>How it works</h4>
 						<h2 className='pbmit-title'>
-							Easy Steps For a Clean <br /> Inside & Outside.
+							A clear process from first call to setup.
 						</h2>
 					</div>
 					<div className='row'>
@@ -32,12 +32,12 @@ const Howwework = () => {
 											<div className='pbmit-ihbox-box-number'>01</div>
 										</div>
 										<h2 className='pbmit-element-title'>
-											Get Your
+											Tell us what
 											<br />
-											Free Quotes
+											you need
 										</h2>
 										<div className='pbmit-heading-desc'>
-											Sed do eiusmod tempor aliqua incididunt ut labore.
+											Share your city, property type and the areas you want to protect.
 										</div>
 									</div>
 								</div>
@@ -63,11 +63,12 @@ const Howwework = () => {
 											<div className='pbmit-ihbox-box-number'>02</div>
 										</div>
 										<h2 className='pbmit-element-title'>
-											Appointment &<br />
-											Consultation
+											Discuss the
+											<br />
+											site
 										</h2>
 										<div className='pbmit-heading-desc'>
-											Sed do eiusmod tempor aliqua incididunt ut labore.
+											We’ll talk through your priorities and any site constraints.
 										</div>
 									</div>
 								</div>
@@ -93,12 +94,12 @@ const Howwework = () => {
 											<div className='pbmit-ihbox-box-number'>03</div>
 										</div>
 										<h2 className='pbmit-element-title'>
-											Capture Your
+											Review the
 											<br />
-											Requirement
+											options
 										</h2>
 										<div className='pbmit-heading-desc'>
-											Sed do eiusmod tempor aliqua incididunt ut labore.
+											Compare suitable equipment, coverage and installation choices.
 										</div>
 									</div>
 								</div>
@@ -124,12 +125,12 @@ const Howwework = () => {
 											<div className='pbmit-ihbox-box-number'>04</div>
 										</div>
 										<h2 className='pbmit-element-title'>
-											Install
+											Install and
 											<br />
-											Your CCTV
+											get started
 										</h2>
 										<div className='pbmit-heading-desc'>
-											Professional installation and support for complete peace of mind.
+											Once approved, we install the agreed system and show you the basics.
 										</div>
 									</div>
 								</div>

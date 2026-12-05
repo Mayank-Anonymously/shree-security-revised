@@ -20,8 +20,8 @@ export async function generateMetadata({ params }) {
 		return {};
 	}
 
-	const title = `${service.title} in Noida, Gurgaon & Faridabad | Shree Security Camera`;
-	const description = `Get ${service.title.toLowerCase()} solutions in Noida, Gurgaon, and Faridabad. Fast installation, quality support, and reliable security systems for homes and businesses.`;
+	const title = `${service.title} in Noida, Gurgaon & Faridabad`;
+	const description = `Explore ${service.title.toLowerCase()} options for homes and businesses in Noida, Gurgaon, and Faridabad. Discuss your site requirements, installation planning, and system choices with Shree Security Camera.`;
 
 	return {
 		title,
@@ -53,8 +53,7 @@ export default async function ServiceDetailPage({ params }) {
 		notFound();
 	}
 
-	const serviceDescription =
-		service.content || '<p>Security solution details available soon.</p>';
+	const serviceDescription = service.content;
 
 	const faqs = [
 		{
@@ -221,10 +220,10 @@ export default async function ServiceDetailPage({ params }) {
 
 							<div className='col-lg-4'>
 								<aside className='bg-light rounded-4 p-4 shadow-sm'>
-									<h2 className='h4 mb-3'>Need a fast quote?</h2>
+									<h2 className='h4 mb-3'>Need help choosing a system?</h2>
 									<p className='text-muted mb-3'>
-										Call us for a same-day site assessment and customized
-										security plan.
+										Call us to discuss your property, requirements and the
+										availability of a site visit.
 									</p>
 									<p className='fw-bold mb-2'>
 										<PhoneCallLink>+91 9015704448</PhoneCallLink>
@@ -238,8 +237,8 @@ export default async function ServiceDetailPage({ params }) {
 								</aside>
 								<div className='mt-4'>
 									<LeadForm
-										title='Get a Free Quote in 30 Minutes'
-										subtitle='Share your city, service, and property details to receive a fast recommendation and pricing estimate.'
+										title='Discuss your requirements'
+										subtitle='Share your city, service and property details so our team can follow up with suitable next steps.'
 									/>
 								</div>
 							</div>

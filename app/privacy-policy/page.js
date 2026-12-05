@@ -3,7 +3,7 @@ import TitleBar from '../../components/common/TitleBar';
 import PhoneCallLink from '../../components/common/PhoneCallLink';
 
 export const metadata = {
-	title: 'Privacy Policy | Shree Security Camera',
+	title: 'Privacy Policy',
 	description:
 		'Privacy Policy for Shree Security Camera. Learn how we collect, use and protect your data when you request CCTV installation and security services in Delhi NCR.',
 	alternates: {

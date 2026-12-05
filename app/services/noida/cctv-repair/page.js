@@ -66,7 +66,7 @@ export default function NoidaCctvRepairPage() {
 										<PhoneCallLink>+91 9015704448</PhoneCallLink>
 									</p>
 									<p className='text-muted mb-3'>
-										Get a same-day camera diagnosis and repair quote.
+										Describe the issue and your location to discuss inspection and repair options.
 									</p>
 									<Link
 										href='/contact-us'

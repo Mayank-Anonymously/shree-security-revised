@@ -4,7 +4,7 @@ import TitleBar from '../../components/common/TitleBar';
 
 export const metadata = {
 	title:
-		'Contact Shree Security Camera | Security Services in Delhi, Noida, Gurgaon & Faridabad',
+		'Contact | Security Services in Delhi, Noida, Gurgaon & Faridabad',
 	description:
 		'Contact Shree Security Camera for CCTV installation, access control, biometric systems, and alarm solutions in Delhi, Noida, Gurgaon, and Faridabad.',
 	alternates: {

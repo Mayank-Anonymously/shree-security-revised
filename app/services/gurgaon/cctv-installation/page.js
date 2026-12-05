@@ -67,7 +67,7 @@ export default function GurgaonCctvPage() {
 										<PhoneCallLink>+91 9015704448</PhoneCallLink>
 									</p>
 									<p className='text-muted mb-3'>
-										Free consultation for CCTV and access control projects.
+										Discuss CCTV and access control options for your site.
 									</p>
 									<Link
 										href='/contact-us'

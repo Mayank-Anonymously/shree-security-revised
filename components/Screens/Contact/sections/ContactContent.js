@@ -94,10 +94,10 @@ const ContactContent = () => {
 						</div>
 						<div className='col-lg-5'>
 							<div className='bg-white border rounded-4 p-4 shadow-sm h-100'>
-								<h3 className='mb-3'>Quick response</h3>
+								<h3 className='mb-3'>Talk to our team</h3>
 								<p className='text-muted mb-2'>
-									Need a fast site visit or security consultation in Delhi or
-									nearby areas?
+									Ask about service availability and the right next step for
+									your property in Delhi or nearby areas.
 								</p>
 								<p className='mb-2'>
 									<PhoneCallLink className='text-decoration-none text-black fw-bold'>

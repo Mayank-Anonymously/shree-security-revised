@@ -3,7 +3,7 @@ import TitleBar from '../../components/common/TitleBar';
 import PhoneCallLink from '../../components/common/PhoneCallLink';
 
 export const metadata = {
-	title: 'Terms & Conditions | Shree Security Camera',
+	title: 'Terms & Conditions',
 	description:
 		'Terms and conditions for using the Shree Security Camera website and for requesting security services across Delhi NCR.',
 	alternates: {
@@ -34,8 +34,8 @@ export default function TermsPage() {
 
 									<h2>1. Definitions</h2>
 									<p>
-										"Company", "we" or "us" means Shree Security Camera. "You"
-										or "Customer" means the person or organization using the
+										&quot;Company&quot;, &quot;we&quot; or &quot;us&quot; means Shree Security Camera. &quot;You&quot;
+										or &quot;Customer&quot; means the person or organization using the
 										website or purchasing services.
 									</p>
 

@@ -10,14 +10,13 @@ const PreHeader = () => (
 						<li>
 							<i className='fa fa-envelope'></i>{' '}
 							<a
-								href='#'
+								href='mailto:support@shreesecuritycamera.com'
 								className='text-decoration-none text-white'>
 								support@shreesecuritycamera.com
 							</a>
 						</li>
 						<li>
-							<i className='fa fa-map-marker'></i> A-146, Top Floor, Veer
-							Savarkar Block, Block S1, Shakarpur, Delhi, 110092, India
+							<i className='fa fa-map-marker'></i> Shakarpur, Delhi · Serving Delhi NCR
 						</li>
 						<li>
 							<i className='fa fa-phone'></i>{' '}

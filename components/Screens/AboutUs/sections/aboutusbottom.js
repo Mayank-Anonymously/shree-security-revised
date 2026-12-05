@@ -1,4 +1,5 @@
 import React from 'react';
+import Image from 'next/image';
 import PhoneCallLink from '../../../common/PhoneCallLink';
 
 const Aboutusbottom = () => {
@@ -11,7 +12,7 @@ const Aboutusbottom = () => {
 							<div className='col-md-5 about-us-bottom_col1'>
 								<div className='pbmit_heading'>
 									<h2>
-										We are <span> No. #1 Security</span> System Company
+										Let’s find the right <span> security system</span> for your property
 									</h2>
 								</div>
 							</div>
@@ -20,10 +21,12 @@ const Aboutusbottom = () => {
 									className='img_box'
 									data-aos='zoom-in'
 									data-aos-duration='1500'>
-									<img
+									<Image
 										src='/images/homepage-3/hexa-img.png'
 										className='img-fluid'
 										alt='hexa'
+										width={420}
+										height={420}
 									/>
 								</div>
 							</div>
@@ -32,13 +35,13 @@ const Aboutusbottom = () => {
 									<div className='pbmit-ihbox-style-7'>
 										<div className='pbmit-ihbox-box'>
 											<h2 className='pbmit-title'>
-												<span className='pbmit-globalcolor'>Call Now : </span>
+												<span className='pbmit-globalcolor'>Speak with our team: </span>
 												<PhoneCallLink className='text-decoration-none'>
 													+91 9015704448
 												</PhoneCallLink>
 											</h2>
 											<div className='pbmit-heading-desc'>
-												Same-Day Appointments Available
+												Ask about service availability in your area.
 											</div>
 										</div>
 									</div>

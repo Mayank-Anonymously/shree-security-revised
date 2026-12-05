@@ -25,16 +25,7 @@ export const metadata = {
 	},
 	description:
 		'Shree Security Camera provides CCTV camera installation, access control, burglar alarm systems, and smart security solutions across Delhi NCR.',
-	keywords: [
-		'Shree Security Camera',
-		'CCTV installation Delhi NCR',
-		'security camera system',
-		'biometric access control',
-		'video door phone',
-		'commercial CCTV',
-		'office security system',
-		'home security installation',
-	],
+
 	alternates: {
 		canonical: 'https://www.shreesecuritycamera.com',
 	},

@@ -1,4 +1,5 @@
 import React from 'react';
+import Link from 'next/link';
 
 const TitleBar = ({ link, page }) => {
 	return (
@@ -14,9 +15,9 @@ const TitleBar = ({ link, page }) => {
 						<div className='pbmit-breadcrumb'>
 							<div className='pbmit-breadcrumb-inner'>
 								<span>
-									<a title='' href='#' className='home'>
+									<Link title='Go to home page' href='/' className='home'>
 										<span>{link}</span>
-									</a>
+									</Link>
 								</span>
 								{' / '}
 								<span>

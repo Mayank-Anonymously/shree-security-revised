@@ -15,17 +15,15 @@ const NumberBanner = () => {
 								<div className='pbmit-ihbox-style-4'>
 									<div className='pbmit-ihbox-headingicon'>
 										<div className='pbmit-ihbox-contents'>
-											<h4 className='pbmit-heading'>Get a Free Site Survey</h4>
+											<h4 className='pbmit-heading'>Need help choosing a system?</h4>
 											<h2 className='pbmit-title '>
 												<PhoneCallLink className='text-white text-decoration-none'>
 													+91 9015704448
 												</PhoneCallLink>
 											</h2>
 											<div className='pbmit-heading-desc'>
-												Protect your property with trusted CCTV, access control,
-												and alarm
-												<br /> solutions designed for homes, businesses, and
-												institutions.
+												Call to discuss CCTV, access control, video door phones
+												or alarm systems for your home or business.
 											</div>
 										</div>
 									</div>

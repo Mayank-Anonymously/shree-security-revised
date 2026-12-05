@@ -13,7 +13,7 @@ const initialValues = {
 
 const LeadForm = ({
 	title = 'Get a Free Quote',
-	subtitle = 'Tell us what you need and our team will contact you within 30 minutes.',
+	subtitle = 'Tell us what you need and our team will follow up to discuss suitable options.',
 }) => {
 	const [form, setForm] = useState(initialValues);
 	const [status, setStatus] = useState({ type: '', message: '' });
@@ -93,12 +93,14 @@ const LeadForm = ({
 				onSubmit={handleSubmit}
 				className='row g-3'>
 				<div className='col-md-6'>
-					<label className='form-label'>Name</label>
+					<label className='form-label' htmlFor='lead-name'>Name</label>
 					<input
+						id='lead-name'
 						type='text'
 						name='name'
 						className='form-control'
 						placeholder='Your name'
+						autoComplete='name'
 						required
 						value={form.name}
 						onChange={handleChange}
@@ -106,12 +108,14 @@ const LeadForm = ({
 				</div>
 
 				<div className='col-md-6'>
-					<label className='form-label'>Phone</label>
+					<label className='form-label' htmlFor='lead-phone'>Phone</label>
 					<input
+						id='lead-phone'
 						type='tel'
 						name='phone'
 						className='form-control'
 						placeholder='Your phone number'
+						autoComplete='tel'
 						required
 						value={form.phone}
 						onChange={handleChange}
@@ -119,8 +123,9 @@ const LeadForm = ({
 				</div>
 
 				<div className='col-md-6'>
-					<label className='form-label'>City</label>
+					<label className='form-label' htmlFor='lead-city'>City</label>
 					<input
+						id='lead-city'
 						type='text'
 						name='city'
 						className='form-control'
@@ -132,8 +137,9 @@ const LeadForm = ({
 				</div>
 
 				<div className='col-md-6'>
-					<label className='form-label'>Service Needed</label>
+					<label className='form-label' htmlFor='lead-service'>Service Needed</label>
 					<input
+						id='lead-service'
 						type='text'
 						name='service'
 						className='form-control'
@@ -145,8 +151,9 @@ const LeadForm = ({
 				</div>
 
 				<div className='col-12'>
-					<label className='form-label'>Message</label>
+					<label className='form-label' htmlFor='lead-message'>Message</label>
 					<textarea
+						id='lead-message'
 						name='message'
 						className='form-control'
 						rows='4'
@@ -161,7 +168,7 @@ const LeadForm = ({
 						type='submit'
 						className='btn btn-primary px-4 py-3 rounded-pill text-decoration-none'
 						disabled={isSubmitting}>
-						{isSubmitting ? 'Sending...' : 'Get a Free Quote in 30 Minutes'}
+						{isSubmitting ? 'Sending...' : 'Request a consultation'}
 					</button>
 				</div>
 

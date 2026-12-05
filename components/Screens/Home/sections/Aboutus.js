@@ -1,4 +1,5 @@
 import React from 'react';
+import Image from 'next/image';
 
 const AboutUs = () => {
 	return (
@@ -8,17 +9,21 @@ const AboutUs = () => {
 					<div className='col-md-12 col-xl-6'>
 						<div className='about-one_leftbox'>
 							<div className='pbmit-shape-pentagon'>
-								<img
-									src='images/homepage-1/about-demo1-bg.jpg'
+								<Image
+									src='/images/homepage-1/about-demo1-bg.jpg'
 									className='img-fluid'
 									alt='shape-one'
+									width={640}
+									height={520}
 								/>
 							</div>
 							<div className='about-one_img02'>
-								<img
-									src='images/homepage-1/cctv-ab-01.png'
+								<Image
+									src='/images/homepage-1/cctv-ab-01.png'
 									className='img-fluid'
 									alt='shape-two'
+									width={480}
+									height={420}
 								/>
 							</div>
 						</div>
@@ -28,14 +33,14 @@ const AboutUs = () => {
 							<div className='pbmit-heading-subheading animation-style2'>
 								<h4 className='pbmit-subtitle'>About Us</h4>
 								<h2 className='pbmit-title'>
-									Our Commitment is Keeping You Safe.
+									Security planned around the way you use your space.
 								</h2>
 								<div className='pbmit-heading-desc'>
-									Our goal is to keep you safe. At Shree Security Camera, we
-									deliver smart, reliable camera and security solutions to
-									protect what matters most. From homes to businesses, our
-									cutting-edge systems offer 24/7 peace of mind, simple, secure,
-									and always watching.
+									Shree Security Camera helps homes and businesses choose
+									practical security systems for their entrances, shared areas,
+									and important assets. We explain the options, plan coverage
+									around the site, and help you understand how to use your
+									system after installation.
 								</div>
 							</div>
 							<div className='about-one_ihbox'>
@@ -44,11 +49,12 @@ const AboutUs = () => {
 										<div className='pbmit-ihbox-style-2'>
 											<div className='pbmit-ihbox-headingicon'>
 												<div className='pbmit-ihbox-contents'>
-													<h2 className='pbmit-title'>Commercial</h2>
+													<h2 className='pbmit-title'>For businesses</h2>
 													<h4 className='pbmit-heading'>CCTV System</h4>
 													<div className='pbmit-heading-desc'>
-														Home security systems detect entry into your home. a
-														siren blares and a professional monitor
+														Plan camera views for entrances, work areas and
+														customer-facing spaces, with recording suited to
+														your site and operating needs.
 													</div>
 												</div>
 											</div>
@@ -65,11 +71,12 @@ const AboutUs = () => {
 										<div className='pbmit-ihbox-style-2'>
 											<div className='pbmit-ihbox-headingicon'>
 												<div className='pbmit-ihbox-contents'>
-													<h2 className='pbmit-title'>Residential </h2>
+													<h2 className='pbmit-title'>For homes</h2>
 													<h4 className='pbmit-heading'>CCTV System</h4>
 													<div className='pbmit-heading-desc'>
-														systems are integrated electronic devices working
-														together with a central control.
+														Monitor key entry points and common areas, and
+														choose a setup that is straightforward for your
+														household to view and manage.
 													</div>
 												</div>
 											</div>

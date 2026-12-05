@@ -2,10 +2,11 @@ import Screen from '../components/common/Screen';
 import AboutUs from '../components/Screens/Home/sections/Aboutus';
 import ServiceHome from '../components/Screens/Home/sections/ServiceHome';
 import SliderComponent from '../components/Screens/Home/sections/Slider';
-import Testimonials from '../components/common/Testimonials';
 import NumberBanner from '../components/common/NumberBanner';
 import Whychooseus from '../components/common/Whychooseus';
 import LeadForm from '../components/common/LeadForm';
+import Howwework from '../components/Screens/AboutUs/sections/Howwework';
+import Testimonials from '../components/common/Testimonials';
 
 export default function Home() {
 	return (
@@ -13,63 +14,34 @@ export default function Home() {
 			<SliderComponent />
 			<AboutUs />
 			<ServiceHome />
-			<NumberBanner />
 			<Whychooseus />
-			<section className='py-5 bg-white'>
+			<Testimonials />
+			<Howwework />
+			<section className='consultation-section'>
 				<div className='container'>
 					<div className='row align-items-center g-4'>
 						<div className='col-lg-6'>
 							<div className='mb-4'>
-								<p className='text-uppercase text-primary fw-bold mb-2'>
-									Simple pricing
+								<p className='section-eyebrow'>Start with your requirements</p>
+								<h2 className='mb-3'>A security plan that fits your property</h2>
+								<p className='text-muted'>
+									The right setup depends on what you need to protect, where
+									people enter, and how you want to review footage or manage
+									access. Tell us a little about your site and we’ll help you
+									work out the next step.
 								</p>
-								<h2 className='mb-3'>Starting packages for smarter security</h2>
-							</div>
-							<div className='row g-3'>
-								<div className='col-md-6'>
-									<div className='border rounded-4 p-4 h-100 shadow-sm'>
-										<h3 className='h5 mb-2'>Home CCTV Kit</h3>
-										<p className='mb-2 text-muted'>2–4 cameras</p>
-										<p className='mb-0 fw-bold'>Starting at ₹12,499</p>
-									</div>
-								</div>
-								<div className='col-md-6'>
-									<div className='border rounded-4 p-4 h-100 shadow-sm'>
-										<h3 className='h5 mb-2'>Office CCTV Kit</h3>
-										<p className='mb-2 text-muted'>4–8 cameras</p>
-										<p className='mb-0 fw-bold'>Starting at ₹28,999</p>
-									</div>
-								</div>
-								<div className='col-md-6'>
-									<div className='border rounded-4 p-4 h-100 shadow-sm'>
-										<h3 className='h5 mb-2'>Biometric System</h3>
-										<p className='mb-2 text-muted'>
-											Attendance + access control
-										</p>
-										<p className='mb-0 fw-bold'>Starting at ₹18,999</p>
-									</div>
-								</div>
-								<div className='col-md-6'>
-									<div className='border rounded-4 p-4 h-100 shadow-sm'>
-										<h3 className='h5 mb-2'>Free Site Survey</h3>
-										<p className='mb-2 text-muted'>
-											No-obligation property review
-										</p>
-										<p className='mb-0 fw-bold'>Same-day consultation</p>
-									</div>
-								</div>
 							</div>
 						</div>
 						<div className='col-lg-6'>
 							<LeadForm
-								title='Get a Free Quote in 30 Minutes'
-								subtitle='Share your city, property type, and service needed to receive a clear security recommendation and pricing estimate.'
+								title='Talk through your security needs'
+								subtitle='Share your location and requirements. Our team will follow up to discuss suitable options and a quote.'
 							/>
 						</div>
 					</div>
 				</div>
 			</section>
-			<Testimonials />
+			<NumberBanner />
 		</Screen>
 	);
 }

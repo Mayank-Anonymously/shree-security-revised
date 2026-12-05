@@ -70,7 +70,7 @@ export default function NoidaCctvPage() {
 										• Maintenance, repair, and support plans
 									</li>
 									<li className='mb-2'>
-										• Affordable packages with fast installation
+										• Options matched to your coverage and recording needs
 									</li>
 								</ul>
 
@@ -86,9 +86,9 @@ export default function NoidaCctvPage() {
 
 							<div className='col-lg-4'>
 								<aside className='bg-light rounded-4 p-4 shadow-sm'>
-									<h3 className='h4 mb-3'>Fast quote</h3>
+									<h3 className='h4 mb-3'>Discuss your site</h3>
 									<p className='text-muted mb-2'>
-										Same-day site visit available.
+										Ask about camera placement, recording and installation options.
 									</p>
 									<p className='fw-bold mb-1'>
 										<PhoneCallLink>+91 9015704448</PhoneCallLink>

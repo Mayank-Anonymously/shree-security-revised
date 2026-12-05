@@ -5,7 +5,7 @@ import PhoneCallLink from '../../../../components/common/PhoneCallLink';
 export const metadata = {
 	title: 'CCTV Camera Installation in Faridabad | Security Systems',
 	description:
-		'Professional CCTV camera installation in Faridabad for residences, offices, schools, commercial properties, and industrial sites. Get a fast quote today.',
+		'Professional CCTV camera installation in Faridabad for residences, offices, schools, commercial properties, and industrial sites. Contact us to discuss coverage and system options.',
 	alternates: {
 		canonical:
 			'https://www.shreesecuritycamera.com/services/faridabad/cctv-installation',
@@ -55,7 +55,7 @@ export default function FaridabadCctvPage() {
 								<ul>
 									<li>Camera site survey and design</li>
 									<li>Wired and wireless surveillance setup</li>
-									<li>Remote mobile access and cloud recording</li>
+									<li>Remote viewing and recording options, depending on the selected system</li>
 									<li>Maintenance, repair, and upgrades</li>
 								</ul>
 							</div>
@@ -66,7 +66,7 @@ export default function FaridabadCctvPage() {
 										<PhoneCallLink>+91 9015704448</PhoneCallLink>
 									</p>
 									<p className='text-muted mb-3'>
-										Talk to our team for a same-day security consultation.
+										Discuss camera coverage, recording and installation for your property.
 									</p>
 									<Link
 										href='/contact-us'

@@ -4,7 +4,7 @@ import JsonFile from '../../utils/servicesJson/file.json';
 
 export const metadata = {
 	title:
-		'Security Services in Noida, Gurgaon & Faridabad | Shree Security Camera',
+		'Security Services in Noida, Gurgaon & Faridabad',
 	description:
 		'CCTV installation, electronic door locks, biometric access control, video door phones, and alarm systems in Noida, Gurgaon, and Faridabad.',
 	alternates: {
@@ -33,11 +33,10 @@ export default function ServicesPage() {
 									Security Solutions for Noida, Gurgaon & Faridabad
 								</h1>
 								<p className='lead text-muted'>
-									We provide end-to-end security systems for residential,
-									commercial, institutional, and industrial spaces across Delhi
-									NCR. From CCTV installation to biometric access controls and
-									smart door entry systems, our solutions are designed for fast
-									deployment, strong protection, and long-term reliability.
+								Explore security systems for residential, commercial,
+								institutional and industrial properties across Delhi NCR. Find
+								practical information about CCTV, biometric access, door
+								entry and alarm options, then contact us to discuss your site.
 								</p>
 							</div>
 						</div>
@@ -77,19 +76,17 @@ export default function ServicesPage() {
 									</h2>
 									<ul className='list-unstyled mb-0'>
 										<li className='mb-2'>
-											• Fast on-site installation across Noida, Gurgaon, and
-											Faridabad
+											• Discuss site requirements and installation planning
 										</li>
 										<li className='mb-2'>
 											• Customized solutions for homes, offices, schools, banks,
 											and malls
 										</li>
 										<li className='mb-2'>
-											• High-quality hardware and reliable after-sales support
+											• Understand system operation and support requirements
 										</li>
 										<li>
-											• SEO-friendly service pages designed for quick indexing
-											and better local visibility
+											• Recommendations for homes, offices and other property types
 										</li>
 									</ul>
 								</div>
