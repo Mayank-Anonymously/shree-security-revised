@@ -1,6 +1,7 @@
 import Link from 'next/link';
 import Script from 'next/script';
 import Screen from '../../../components/common/Screen';
+import PhoneCallLink from '../../../components/common/PhoneCallLink';
 import JsonFile from '../../../utils/servicesJson/file.json';
 
 export const metadata = {
@@ -37,44 +38,26 @@ const faqs = [
 			'Yes. We provide biometric attendance systems and access control devices for office staff, schools, factories, and institutional buildings.',
 	},
 	{
-		question: 'How quickly can a project be completed in Noida?',
+		question: 'How long does a security installation take in Noida?',
 		answer:
-			'The timeline depends on site requirements and system complexity, but standard installations are typically completed within a few days after inspection and approval.',
+			'Timing depends on the property layout, cabling, selected equipment, and site access. We can discuss an estimated schedule after reviewing your requirements.',
 	},
 ];
 
 const schema = [
 	{
 		'@context': 'https://schema.org',
-		'@type': 'LocalBusiness',
-		name: 'Shree Security Camera',
+		'@type': 'Service',
+		name: 'Security installation services in Noida',
 		description:
 			'Security installation services in Noida including CCTV systems, biometric access control, video door phones, and alarm solutions.',
-		telephone: '+91 9015704448',
-		email: 'support@shreesecuritycamera.com',
+		serviceType: 'CCTV, access control, biometric, video door phone, and alarm installation',
+		provider: {
+			'@type': 'Organization',
+			name: 'Shree Security Camera',
+		},
 		url: 'https://www.shreesecuritycamera.com',
 		areaServed: ['Noida', 'Delhi NCR'],
-		address: {
-			'@type': 'PostalAddress',
-			addressLocality: 'Noida',
-			addressRegion: 'Uttar Pradesh',
-			addressCountry: 'IN',
-		},
-		priceRange: '$$',
-		makesOffer: [
-			{
-				'@type': 'Offer',
-				itemOffered: { '@type': 'Service', name: 'CCTV Installation' },
-			},
-			{
-				'@type': 'Offer',
-				itemOffered: { '@type': 'Service', name: 'Biometric Access Control' },
-			},
-			{
-				'@type': 'Offer',
-				itemOffered: { '@type': 'Service', name: 'Security Alarm System' },
-			},
-		],
 	},
 	{
 		'@context': 'https://schema.org',
@@ -105,11 +88,21 @@ export default function NoidaServicePage() {
 									CCTV, Alarm & Access Control Solutions in Noida
 								</h1>
 								<p className='lead text-muted'>
-									We provide reliable security solutions for homes, offices,
-									societies, schools, banks, and retail spaces in Noida. Our
-									team helps secure property with modern systems, high-quality
-									hardware, and quick support for daily protection needs.
+									Compare CCTV, access, entry and alarm options for homes,
+									offices, societies, schools and shops in Noida. We can help
+									you consider coverage, entrances and daily use when discussing
+									a suitable setup.
 								</p>
+								<div className='d-flex justify-content-center gap-2 flex-wrap'>
+									<PhoneCallLink className='btn btn-outline-primary text-decoration-none'>
+										Call +91 9015704448
+									</PhoneCallLink>
+									<Link
+										href='/contact-us'
+										className='btn btn-primary text-decoration-none'>
+										Request a consultation
+									</Link>
+								</div>
 							</div>
 						</div>
 
@@ -122,7 +115,7 @@ export default function NoidaServicePage() {
 										<div className='card-body p-4'>
 											<h2 className='h5 mb-3'>{service.title}</h2>
 											<p className='text-muted mb-3'>
-												Installation and support across Noida.
+												{service.summary}
 											</p>
 											<Link
 												href={`/services/${service.slug}`}
@@ -139,19 +132,18 @@ export default function NoidaServicePage() {
 							<div className='col-lg-12'>
 								<div className='bg-light rounded-4 p-4 p-lg-5'>
 									<h2 className='mb-3'>
-										Why Noida businesses and families upgrade their security
+										Choose systems around the needs of your Noida property
 									</h2>
 									<p className='text-muted'>
-										Noida is a growing urban centre with high footfall, busy
-										commercial areas, and a large number of residential
-										communities. For both homes and businesses, a dependable
-										security setup is essential to reduce risk, protect assets,
-										and increase confidence in day-to-day operations.
+										Apartment entrances, office floors, retail counters and
+										industrial spaces have different coverage and access needs.
+										Consider which areas need visibility, who should manage
+										entry, and how any system will be used day to day.
 									</p>
 									<p className='text-muted mb-0'>
-										Our installations support safer entry points, stronger
-										perimeter monitoring, and easier attendance or access
-										management for teams, residents, and visitors.
+										We can discuss these requirements with you and explain
+										relevant equipment and installation choices for your
+										property.
 									</p>
 								</div>
 							</div>

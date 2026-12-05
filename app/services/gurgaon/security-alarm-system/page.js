@@ -5,7 +5,7 @@ import PhoneCallLink from '../../../../components/common/PhoneCallLink';
 export const metadata = {
 	title: 'Security Alarm System in Gurgaon | Burglar Alarm Installation',
 	description:
-		'Install a security alarm system in Gurgaon for homes and businesses. Burglar alarm, fire alarm, and smart intrusion protection for offices, shops, and residential properties.',
+		'Discuss intrusion alarm options in Gurgaon for homes and businesses. Plan suitable sensors, control points and alert methods around your property.',
 	alternates: {
 		canonical:
 			'https://www.shreesecuritycamera.com/services/gurgaon/security-alarm-system',
@@ -13,7 +13,7 @@ export const metadata = {
 	openGraph: {
 		title: 'Security Alarm System in Gurgaon',
 		description:
-			'Affordable and reliable burglar alarm and fire alarm systems in Gurgaon for property protection.',
+			'Discuss intrusion alarm sensors, control panels and alert options for properties in Gurgaon.',
 		url: 'https://www.shreesecuritycamera.com/services/gurgaon/security-alarm-system',
 	},
 };
@@ -31,9 +31,9 @@ export default function GurgaonAlarmPage() {
 								</p>
 								<h1 className='mb-3'>Security Alarm System in Gurgaon</h1>
 								<p className='lead text-muted'>
-									Protect your property with burglar alarms, fire alarms, and
-									smart security alerts for offices, residences, and commercial
-									spaces in Gurgaon.
+									Consider intrusion sensors and an alarm panel for the doors,
+									windows or areas you want to monitor. Equipment and alert
+									options depend on the property and selected system.
 								</p>
 								<div className='d-flex justify-content-center gap-2 flex-wrap'>
 									<Link
@@ -51,12 +51,12 @@ export default function GurgaonAlarmPage() {
 						</div>
 						<div className='row g-4'>
 							<div className='col-lg-8'>
-								<h2>Alarm systems for all property types</h2>
+								<h2>Plan alarm coverage for your property</h2>
 								<ul>
-									<li>Home security alarm systems</li>
-									<li>Office and warehouse intrusion protection</li>
-									<li>Fire detection and emergency notification</li>
-									<li>Integration with CCTV and access control</li>
+									<li>Identify doors, windows and interior areas for sensors</li>
+									<li>Decide how users will arm and disarm the panel</li>
+									<li>Choose who should receive alerts and how they are sent</li>
+									<li>Assess fire detection separately against applicable safety requirements</li>
 								</ul>
 							</div>
 							<div className='col-lg-4'>
@@ -66,7 +66,7 @@ export default function GurgaonAlarmPage() {
 										<PhoneCallLink>+91 9015704448</PhoneCallLink>
 									</p>
 									<p className='text-muted mb-3'>
-										Book a quick assessment for your alarm system requirements.
+										Discuss sensor placement, panel options and alert requirements with our team.
 									</p>
 									<Link
 										href='/contact-us'

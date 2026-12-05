@@ -5,7 +5,7 @@ import PhoneCallLink from '../../../../components/common/PhoneCallLink';
 export const metadata = {
 	title: 'CCTV Installation in Gurgaon | Security Camera System Installer',
 	description:
-		'Get professional CCTV installation in Gurgaon for offices, shops, apartments, warehouses, and commercial spaces. Safe, secure, and affordable installation packages.',
+		'Plan CCTV installation in Gurgaon for homes, offices, shops, apartments and warehouses. Discuss camera coverage, recording and suitable equipment for your site.',
 	alternates: {
 		canonical:
 			'https://www.shreesecuritycamera.com/services/gurgaon/cctv-installation',
@@ -31,9 +31,9 @@ export default function GurgaonCctvPage() {
 								</p>
 								<h1 className='mb-3'>CCTV Installation in Gurgaon</h1>
 								<p className='lead text-muted'>
-									Protect your property with smart CCTV systems installed by a
-									experienced team in Gurgaon. We design systems around your
-									space, security levels, and budget.
+									Plan CCTV coverage for homes, offices, shops, apartments and
+									warehouses in Gurgaon. Camera positions, recording and
+									equipment choices depend on your property and priorities.
 								</p>
 								<div className='d-flex justify-content-center gap-2 flex-wrap'>
 									<Link
@@ -51,13 +51,12 @@ export default function GurgaonCctvPage() {
 						</div>
 						<div className='row g-4'>
 							<div className='col-lg-8'>
-								<h2>Popular CCTV solutions in Gurgaon</h2>
+								<h2>Plan your CCTV coverage</h2>
 								<ul>
-									<li>Apartment and society CCTV systems</li>
-									<li>Office and corporate surveillance</li>
-									<li>Retail shop and showroom monitoring</li>
-									<li>Warehouses and industrial perimeter protection</li>
-									<li>Remote mobile access and recording</li>
+									<li>Identify entrances, shared areas and activity zones</li>
+									<li>Consider indoor or outdoor mounting and available lighting</li>
+									<li>Discuss cabling, recording and storage requirements</li>
+									<li>Ask whether remote viewing is supported by the selected system</li>
 								</ul>
 							</div>
 							<div className='col-lg-4'>
@@ -67,7 +66,7 @@ export default function GurgaonCctvPage() {
 										<PhoneCallLink>+91 9015704448</PhoneCallLink>
 									</p>
 									<p className='text-muted mb-3'>
-										Discuss CCTV and access control options for your site.
+										Discuss CCTV coverage and recording options for your site.
 									</p>
 									<Link
 										href='/contact-us'

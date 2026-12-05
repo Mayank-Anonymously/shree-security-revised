@@ -5,7 +5,7 @@ import PhoneCallLink from '../../../../components/common/PhoneCallLink';
 export const metadata = {
 	title: 'Commercial CCTV in Noida | Office, Retail & Business Security',
 	description:
-		'Commercial CCTV in Noida for offices, retail stores, schools, warehouses, and businesses. Get professional installation and security monitoring for your property.',
+		'Plan commercial CCTV coverage in Noida for offices, retail spaces, schools and warehouses. Discuss camera placement, recording and installation options for your site.',
 	alternates: {
 		canonical:
 			'https://www.shreesecuritycamera.com/services/noida/commercial-cctv',
@@ -31,9 +31,9 @@ export default function NoidaCommercialCctvPage() {
 								</p>
 								<h1 className='mb-3'>Commercial CCTV in Noida</h1>
 								<p className='lead text-muted'>
-									We provide business CCTV systems designed for office spaces,
-									shops, factories, and institutional buildings that need
-									round-the-clock monitoring and protection.
+									Plan camera coverage for offices, shops, warehouses and
+									institutional properties in Noida. The layout, lighting,
+									recording requirements and selected equipment shape the system.
 								</p>
 								<div className='d-flex justify-content-center gap-2 flex-wrap'>
 									<Link
@@ -51,12 +51,12 @@ export default function NoidaCommercialCctvPage() {
 						</div>
 						<div className='row g-4'>
 							<div className='col-lg-8'>
-								<h2>Best for commercial properties</h2>
+								<h2>Plan coverage for your business</h2>
 								<ul>
-									<li>Corporate offices and workspaces</li>
-									<li>Retail shops and showrooms</li>
-									<li>Warehouses and manufacturing units</li>
-									<li>Schools, clinics, and public buildings</li>
+									<li>Identify entrances, counters, corridors and stock areas to cover</li>
+									<li>Consider lighting, mounting locations and cabling routes</li>
+									<li>Decide how long recordings should be retained</li>
+									<li>Check whether remote viewing is needed and supported by the selected system</li>
 								</ul>
 							</div>
 							<div className='col-lg-4'>

@@ -1,19 +1,19 @@
 import Link from 'next/link';
 import Screen from '../../components/common/Screen';
+import PhoneCallLink from '../../components/common/PhoneCallLink';
 import JsonFile from '../../utils/servicesJson/file.json';
 
 export const metadata = {
-	title:
-		'Security Services in Noida, Gurgaon & Faridabad',
+	title: 'Security Services in Delhi NCR | CCTV, Access & Alarms',
 	description:
-		'CCTV installation, electronic door locks, biometric access control, video door phones, and alarm systems in Noida, Gurgaon, and Faridabad.',
+		'Explore CCTV installation, electronic door locks, biometric systems, video door phones and security alarms for properties across Delhi NCR.',
 	alternates: {
 		canonical: 'https://www.shreesecuritycamera.com/services',
 	},
 	openGraph: {
 		title: 'Security Camera & Access Control Services in Delhi NCR',
 		description:
-			'Complete security solutions for homes, offices, schools, banks, and retail spaces in Noida, Gurgaon, and Faridabad.',
+			'Compare security systems for homes, offices, schools, shops and other properties across Delhi NCR.',
 		url: 'https://www.shreesecuritycamera.com/services',
 	},
 };
@@ -30,14 +30,23 @@ export default function ServicesPage() {
 									Security Services
 								</p>
 								<h1 className='mb-3'>
-									Security Solutions for Noida, Gurgaon & Faridabad
+									Security Services Across Delhi NCR
 								</h1>
 								<p className='lead text-muted'>
-								Explore security systems for residential, commercial,
-								institutional and industrial properties across Delhi NCR. Find
-								practical information about CCTV, biometric access, door
-								entry and alarm options, then contact us to discuss your site.
+									Compare CCTV, access, entry and alarm options for homes,
+									workplaces and other properties. Each service page explains
+									what to consider before choosing a system.
 								</p>
+								<div className='d-flex justify-content-center gap-2 flex-wrap'>
+									<PhoneCallLink className='btn btn-outline-primary text-decoration-none'>
+										Call +91 9015704448
+									</PhoneCallLink>
+									<Link
+										href='/contact-us'
+										className='btn btn-primary text-decoration-none'>
+										Request a consultation
+									</Link>
+								</div>
 							</div>
 						</div>
 
@@ -53,9 +62,7 @@ export default function ServicesPage() {
 											</span>
 											<h2 className='h4 mb-3'>{service.title}</h2>
 											<p className='text-muted mb-4'>
-												Trusted {service.title.toLowerCase()} services in Noida,
-												Gurgaon, and Faridabad for homes, offices, schools, and
-												retail properties.
+												{service.summary}
 											</p>
 											<Link
 												href={`/services/${service.slug}`}
@@ -71,22 +78,19 @@ export default function ServicesPage() {
 						<div className='row mt-5 pt-4'>
 							<div className='col-lg-10 mx-auto'>
 								<div className='bg-light rounded-4 p-4 p-lg-5'>
-									<h2 className='mb-3'>
-										Why businesses and homeowners choose us
-									</h2>
+									<h2 className='mb-3'>How to get started</h2>
 									<ul className='list-unstyled mb-0'>
 										<li className='mb-2'>
-											• Discuss site requirements and installation planning
+											• Share your property type, location and security priorities
 										</li>
 										<li className='mb-2'>
-											• Customized solutions for homes, offices, schools, banks,
-											and malls
+											• Discuss equipment choices and site compatibility
 										</li>
 										<li className='mb-2'>
-											• Understand system operation and support requirements
+											• Review the proposed coverage and installation scope
 										</li>
 										<li>
-											• Recommendations for homes, offices and other property types
+											• Ask about a free site survey for your property
 										</li>
 									</ul>
 								</div>

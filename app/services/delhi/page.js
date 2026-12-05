@@ -1,6 +1,7 @@
 import Link from 'next/link';
 import Script from 'next/script';
 import Screen from '../../../components/common/Screen';
+import PhoneCallLink from '../../../components/common/PhoneCallLink';
 import JsonFile from '../../../utils/servicesJson/file.json';
 
 export const metadata = {
@@ -37,44 +38,26 @@ const faqs = [
 			'Yes. We provide biometric attendance systems and access control solutions for offices, schools, institutions, clinics, and commercial buildings.',
 	},
 	{
-		question: 'How quickly can a project be completed in Delhi?',
+		question: 'How long does a security installation take in Delhi?',
 		answer:
-			'The timeline depends on project size and complexity, but standard CCTV and access control installations are usually completed quickly after the site survey and approval.',
+			'Timing depends on the property layout, cabling, selected equipment, and site access. We can discuss an estimated schedule after reviewing your requirements.',
 	},
 ];
 
 const schema = [
 	{
 		'@context': 'https://schema.org',
-		'@type': 'LocalBusiness',
-		name: 'Shree Security Camera',
+		'@type': 'Service',
+		name: 'Security installation services in Delhi',
 		description:
 			'Security installation services in Delhi including CCTV systems, biometric access control, video door phones, and alarm solutions.',
-		telephone: '+91 9015704448',
-		email: 'support@shreesecuritycamera.com',
+		serviceType: 'CCTV, access control, biometric, video door phone, and alarm installation',
+		provider: {
+			'@type': 'Organization',
+			name: 'Shree Security Camera',
+		},
 		url: 'https://www.shreesecuritycamera.com',
 		areaServed: ['Delhi', 'Delhi NCR'],
-		address: {
-			'@type': 'PostalAddress',
-			addressLocality: 'Delhi',
-			addressRegion: 'Delhi',
-			addressCountry: 'IN',
-		},
-		priceRange: '$$',
-		makesOffer: [
-			{
-				'@type': 'Offer',
-				itemOffered: { '@type': 'Service', name: 'CCTV Installation' },
-			},
-			{
-				'@type': 'Offer',
-				itemOffered: { '@type': 'Service', name: 'Biometric Access Control' },
-			},
-			{
-				'@type': 'Offer',
-				itemOffered: { '@type': 'Service', name: 'Security Alarm System' },
-			},
-		],
 	},
 	{
 		'@context': 'https://schema.org',
@@ -105,12 +88,21 @@ export default function DelhiServicePage() {
 									CCTV, Alarm & Access Control Solutions in Delhi
 								</h1>
 								<p className='lead text-muted'>
-									We provide dependable security systems for homes, offices,
-									commercial buildings, schools, shops, and residential
-									societies across Delhi. Our team helps secure every property
-									with modern systems and quick, professional installation
-									support.
+									Explore CCTV, access, entry and alarm options for homes,
+									offices, shops, schools and residential communities in Delhi.
+									The right setup depends on your layout, entry points and
+									day-to-day requirements.
 								</p>
+								<div className='d-flex justify-content-center gap-2 flex-wrap'>
+									<PhoneCallLink className='btn btn-outline-primary text-decoration-none'>
+										Call +91 9015704448
+									</PhoneCallLink>
+									<Link
+										href='/contact-us'
+										className='btn btn-primary text-decoration-none'>
+										Request a consultation
+									</Link>
+								</div>
 							</div>
 						</div>
 
@@ -123,7 +115,7 @@ export default function DelhiServicePage() {
 										<div className='card-body p-4'>
 											<h2 className='h5 mb-3'>{service.title}</h2>
 											<p className='text-muted mb-3'>
-												Installation and support across Delhi.
+												{service.summary}
 											</p>
 											<Link
 												href={`/services/${service.slug}`}
@@ -140,20 +132,18 @@ export default function DelhiServicePage() {
 							<div className='col-lg-12'>
 								<div className='bg-light rounded-4 p-4 p-lg-5'>
 									<h2 className='mb-3'>
-										Why Delhi homes and businesses upgrade their security
+										Plan security around your Delhi property
 									</h2>
 									<p className='text-muted'>
-										Delhi has a mix of residential, commercial, retail, and
-										civic properties, which makes reliable security monitoring
-										essential. From apartment entry points to office corridors
-										and commercial premises, a secure and professionally
-										installed system helps reduce risk and improve daily peace
-										of mind.
+										A useful security plan starts with the areas you need to
+										cover and how people move through the property. Entrances,
+										lighting, shared spaces, recording needs and existing
+										equipment can all affect which system is suitable.
 									</p>
 									<p className='text-muted mb-0'>
-										Our solutions are designed to support easy access control,
-										faster incident monitoring, and fewer security gaps across
-										your property.
+										Tell us what matters most at your site and we can discuss
+										appropriate equipment and installation options before you
+										request a quote.
 									</p>
 								</div>
 							</div>

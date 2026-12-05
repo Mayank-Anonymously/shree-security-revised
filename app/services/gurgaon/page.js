@@ -1,6 +1,7 @@
 import Link from 'next/link';
 import Script from 'next/script';
 import Screen from '../../../components/common/Screen';
+import PhoneCallLink from '../../../components/common/PhoneCallLink';
 import JsonFile from '../../../utils/servicesJson/file.json';
 
 export const metadata = {
@@ -35,47 +36,29 @@ const faqs = [
 		question:
 			'Do you offer alarm systems and fire safety integration in Gurgaon?',
 		answer:
-			'Yes. We install security alarm panels, intrusion detection systems, and can support integration with fire alarms and safety monitoring for commercial and residential properties.',
+			'We can discuss intrusion alarm panels and suitable sensor options. Fire detection is a separate system; compatibility and requirements depend on the property and applicable safety rules.',
 	},
 	{
-		question: 'How quickly can a security system be installed in Gurgaon?',
+		question: 'How long does security system installation take in Gurgaon?',
 		answer:
-			'Most standard installations are completed within a few days after site inspection and approval, depending on property size, wiring, and system requirements.',
+			'Timing depends on the property layout, cabling, selected equipment, and site access. We can discuss an estimated schedule after reviewing your requirements.',
 	},
 ];
 
 const schema = [
 	{
 		'@context': 'https://schema.org',
-		'@type': 'LocalBusiness',
-		name: 'Shree Security Camera',
+		'@type': 'Service',
+		name: 'Security installation services in Gurgaon',
 		description:
 			'Security services in Gurgaon including CCTV camera installation, access control, biometric systems, video door phones, and alarm systems.',
-		telephone: '+91 9015704448',
-		email: 'support@shreesecuritycamera.com',
+		serviceType: 'CCTV, access control, biometric, video door phone, and alarm installation',
+		provider: {
+			'@type': 'Organization',
+			name: 'Shree Security Camera',
+		},
 		url: 'https://www.shreesecuritycamera.com',
 		areaServed: ['Gurgaon', 'Delhi NCR', 'Noida', 'Faridabad'],
-		address: {
-			'@type': 'PostalAddress',
-			addressLocality: 'Gurgaon',
-			addressRegion: 'Haryana',
-			addressCountry: 'IN',
-		},
-		priceRange: '$$',
-		makesOffer: [
-			{
-				'@type': 'Offer',
-				itemOffered: { '@type': 'Service', name: 'CCTV Installation' },
-			},
-			{
-				'@type': 'Offer',
-				itemOffered: { '@type': 'Service', name: 'Biometric Access Control' },
-			},
-			{
-				'@type': 'Offer',
-				itemOffered: { '@type': 'Service', name: 'Security Alarm System' },
-			},
-		],
 	},
 	{
 		'@context': 'https://schema.org',
@@ -104,11 +87,21 @@ export default function GurgaonServicePage() {
 								</p>
 								<h1 className='mb-3'>Advanced Security Systems in Gurgaon</h1>
 								<p className='lead text-muted'>
-									We provide modern security solutions in Gurgaon for apartment
-									complexes, offices, retail stores, factories, schools, and
-									commercial facilities that need dependable CCTV, access
-									control, and alarm protection.
+									Explore CCTV, access, entry and alarm options for apartments,
+									offices, shops, schools and commercial properties in Gurgaon.
+									Your layout, entry points and operating routines help determine
+									which setup is appropriate.
 								</p>
+								<div className='d-flex justify-content-center gap-2 flex-wrap'>
+									<PhoneCallLink className='btn btn-outline-primary text-decoration-none'>
+										Call +91 9015704448
+									</PhoneCallLink>
+									<Link
+										href='/contact-us'
+										className='btn btn-primary text-decoration-none'>
+										Request a consultation
+									</Link>
+								</div>
 							</div>
 						</div>
 
@@ -121,7 +114,7 @@ export default function GurgaonServicePage() {
 										<div className='card-body p-4'>
 											<h2 className='h5 mb-3'>{service.title}</h2>
 											<p className='text-muted mb-3'>
-												Professional installation and support across Gurgaon.
+												{service.summary}
 											</p>
 											<Link
 												href={`/services/${service.slug}`}
@@ -138,23 +131,18 @@ export default function GurgaonServicePage() {
 							<div className='col-lg-12'>
 								<div className='bg-light rounded-4 p-4 p-lg-5'>
 									<h2 className='mb-3'>
-										Why Gurgaon properties choose our security systems
+										Plan security for the way your Gurgaon property is used
 									</h2>
 									<p className='text-muted'>
-										Gurgaon is a fast-moving business and residential hub, and
-										every property needs reliable protection. From luxury
-										apartments and villas to office spaces, schools, and retail
-										stores, we provide security systems that help you protect
-										assets, improve visibility, and reduce operational risks.
-										Our team works with modern hardware, smart analytics, and
-										professional installation standards to deliver long-term
-										peace of mind.
+										Shared entrances, office access, loading areas and customer
+										spaces call for different security considerations. Start by
+										identifying the areas that need visibility or controlled
+										entry and any existing equipment that a new system may need
+										to work with.
 									</p>
 									<p className='text-muted mb-0'>
-										Whether you need a secure entrance system, CCTV coverage
-										around the boundary, or access control for employee
-										movement, we design solutions based on your site layout and
-										business requirements.
+										Our team can use those details to discuss suitable options
+										and the scope of installation for your site.
 									</p>
 								</div>
 							</div>

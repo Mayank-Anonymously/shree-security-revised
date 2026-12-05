@@ -1,94 +1,74 @@
-import React from 'react';
 import Image from 'next/image';
+import Link from 'next/link';
+import { FaArrowRight, FaCheck } from 'react-icons/fa';
 
-const AboutUs = () => {
-	return (
-		<section className='about-section_one'>
-			<div className='container'>
-				<div className='row'>
-					<div className='col-md-12 col-xl-6'>
-						<div className='about-one_leftbox'>
-							<div className='pbmit-shape-pentagon'>
-								<Image
-									src='/images/homepage-1/about-demo1-bg.jpg'
-									className='img-fluid'
-									alt='shape-one'
-									width={640}
-									height={520}
-								/>
-							</div>
-							<div className='about-one_img02'>
-								<Image
-									src='/images/homepage-1/cctv-ab-01.png'
-									className='img-fluid'
-									alt='shape-two'
-									width={480}
-									height={420}
-								/>
-							</div>
-						</div>
-					</div>
-					<div className='col-md-12 col-xl-6'>
-						<div className='about-one_right'>
-							<div className='pbmit-heading-subheading animation-style2'>
-								<h4 className='pbmit-subtitle'>About Us</h4>
-								<h2 className='pbmit-title'>
-									Security planned around the way you use your space.
-								</h2>
-								<div className='pbmit-heading-desc'>
-									Shree Security Camera helps homes and businesses choose
-									practical security systems for their entrances, shared areas,
-									and important assets. We explain the options, plan coverage
-									around the site, and help you understand how to use your
-									system after installation.
-								</div>
-							</div>
-							<div className='about-one_ihbox'>
-								<div className='row'>
-									<div className='col-md-6'>
-										<div className='pbmit-ihbox-style-2'>
-											<div className='pbmit-ihbox-headingicon'>
-												<div className='pbmit-ihbox-contents'>
-													<h2 className='pbmit-title'>For businesses</h2>
-													<h4 className='pbmit-heading'>CCTV System</h4>
-													<div className='pbmit-heading-desc'>
-														Plan camera views for entrances, work areas and
-														customer-facing spaces, with recording suited to
-														your site and operating needs.
-													</div>
-												</div>
-											</div>
-										</div>
-										<div className='about-one_btn'>
-											<a
-												className='pbmit-btn'
-												href='/about-us'>
-												<span>More </span>
-											</a>
-										</div>
-									</div>
-									<div className='col-md-6 ps-md-0'>
-										<div className='pbmit-ihbox-style-2'>
-											<div className='pbmit-ihbox-headingicon'>
-												<div className='pbmit-ihbox-contents'>
-													<h2 className='pbmit-title'>For homes</h2>
-													<h4 className='pbmit-heading'>CCTV System</h4>
-													<div className='pbmit-heading-desc'>
-														Monitor key entry points and common areas, and
-														choose a setup that is straightforward for your
-														household to view and manage.
-													</div>
-												</div>
-											</div>
-										</div>
-									</div>
-								</div>
-							</div>
-						</div>
-					</div>
-				</div>
+const solutions = [
+	{
+		type: 'Residential security',
+		title: 'A safer, smarter home.',
+		description:
+			'Keep an eye on the places your family uses every day with security selected for your home and routines.',
+		image: '/images/india/mumbai-home.jpg',
+		items: [
+			'Home CCTV cameras',
+			'Mobile viewing options',
+			'Video door phones',
+			'Smart door locks',
+		],
+		link: '/services/cctv-installation',
+	},
+	{
+		type: 'Commercial security',
+		title: 'More visibility for business.',
+		description:
+			'Bring surveillance and entry management together for workplaces, institutions and customer-facing spaces.',
+		image: '/images/india/hyderabad-office.jpg',
+		items: [
+			'Office and factory CCTV',
+			'School and hospital security',
+			'Retail store surveillance',
+			'Biometric access management',
+		],
+		link: '/services',
+	},
+];
+
+const AboutUs = () => (
+	<section className='solutions-section' id='solutions'>
+		<div className='container'>
+			<div className='section-heading'>
+				<p className='section-eyebrow'>Security for every kind of space</p>
+				<h2>Protection designed around how you live and work.</h2>
+				<p>
+					From a family home to a busy workplace, the right setup starts with
+					understanding the people, entrances and assets that matter to you.
+				</p>
 			</div>
-		</section>
-	);
-};
+			<div className='solutions-grid'>
+				{solutions.map((solution) => (
+					<article className='solution-card' key={solution.type}>
+						<div className='solution-image'>
+							<Image src={solution.image} alt='' fill sizes='(max-width: 760px) 100vw, 50vw' />
+							<div className='solution-image-overlay' />
+							<span className='solution-type'>{solution.type}</span>
+							<h3>{solution.title}</h3>
+						</div>
+						<div className='solution-copy'>
+							<p>{solution.description}</p>
+							<ul>
+								{solution.items.map((item) => (
+									<li key={item}><FaCheck aria-hidden='true' /> {item}</li>
+								))}
+							</ul>
+							<Link className='service-card-link' href={solution.link}>
+								Explore this solution <FaArrowRight aria-hidden='true' />
+							</Link>
+						</div>
+					</article>
+				))}
+			</div>
+		</div>
+	</section>
+);
+
 export default AboutUs;

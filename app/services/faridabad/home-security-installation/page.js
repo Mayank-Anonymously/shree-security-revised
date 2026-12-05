@@ -68,7 +68,7 @@ export default function FaridabadHomeSecurityPage() {
 										<PhoneCallLink>+91 9015704448</PhoneCallLink>
 									</p>
 									<p className='text-muted mb-3'>
-										Book a site visit and get a custom home security plan.
+										Ask about a free site survey and suitable options for your home.
 									</p>
 									<Link
 										href='/contact-us'

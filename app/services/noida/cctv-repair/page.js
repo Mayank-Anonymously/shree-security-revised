@@ -5,7 +5,7 @@ import PhoneCallLink from '../../../../components/common/PhoneCallLink';
 export const metadata = {
 	title: 'CCTV Repair in Noida | Camera Maintenance & Service',
 	description:
-		'Need CCTV repair in Noida? We fix camera faults, power issues, recording problems, and faulty wiring for homes and businesses. Fast service and support.',
+		'Contact Shree Security Camera to discuss CCTV faults, power issues, recording problems, and wiring concerns at homes and businesses in Noida.',
 	alternates: {
 		canonical: 'https://www.shreesecuritycamera.com/services/noida/cctv-repair',
 	},
@@ -31,8 +31,8 @@ export default function NoidaCctvRepairPage() {
 								<h1 className='mb-3'>CCTV Repair & Maintenance in Noida</h1>
 								<p className='lead text-muted'>
 									If your surveillance system is not recording, showing poor
-									image quality, or failing overnight, our CCTV experts in Noida
-									can diagnose and repair it quickly.
+									image quality, or failing overnight, describe the issue to our
+									team to discuss inspection and repair options in Noida.
 								</p>
 								<div className='d-flex justify-content-center gap-2 flex-wrap'>
 									<Link
@@ -50,7 +50,7 @@ export default function NoidaCctvRepairPage() {
 						</div>
 						<div className='row g-4'>
 							<div className='col-lg-8'>
-								<h2>Common CCTV issues we fix</h2>
+								<h2>Common CCTV issues to check</h2>
 								<ul>
 									<li>Camera not powering on</li>
 									<li>Blurry or low-quality video</li>
@@ -61,7 +61,7 @@ export default function NoidaCctvRepairPage() {
 							</div>
 							<div className='col-lg-4'>
 								<aside className='bg-light rounded-4 p-4 shadow-sm'>
-									<h3 className='h4 mb-3'>Need urgent help?</h3>
+									<h3 className='h4 mb-3'>Need CCTV assistance?</h3>
 									<p className='fw-bold mb-2'>
 										<PhoneCallLink>+91 9015704448</PhoneCallLink>
 									</p>

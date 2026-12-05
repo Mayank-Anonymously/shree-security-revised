@@ -31,9 +31,9 @@ export default function FaridabadVideoDoorPhonePage() {
 								</p>
 								<h1 className='mb-3'>Video Door Phone in Faridabad</h1>
 								<p className='lead text-muted'>
-									Enhance your home and office entry system with modern video
-									door phones, remote visitor viewing, and secure communication
-									for your property.
+									See and speak with visitors at your entrance before deciding
+									whether to grant access. Indoor stations, app connectivity and
+									gate integration depend on the selected model and site setup.
 								</p>
 								<div className='d-flex justify-content-center gap-2 flex-wrap'>
 									<Link
@@ -54,9 +54,9 @@ export default function FaridabadVideoDoorPhonePage() {
 								<h2>Benefits of video door phones</h2>
 								<ul>
 									<li>See and speak to visitors before opening the door</li>
-									<li>Reduce unwanted entry and unauthorized access</li>
-									<li>Ideal for homes, apartments, and offices</li>
-									<li>Works well with other security systems</li>
+									<li>Choose the number of entrances and indoor stations</li>
+									<li>Check visibility and lighting at the entrance</li>
+									<li>Confirm compatibility before connecting to an existing gate or access system</li>
 								</ul>
 							</div>
 							<div className='col-lg-4'>
@@ -66,7 +66,7 @@ export default function FaridabadVideoDoorPhonePage() {
 										<PhoneCallLink>+91 9015704448</PhoneCallLink>
 									</p>
 									<p className='text-muted mb-3'>
-										Ask about a site assessment and suitable system options.
+										Discuss entrance layout, wiring and available system options.
 									</p>
 									<Link
 										href='/contact-us'

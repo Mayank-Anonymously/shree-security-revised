@@ -3,17 +3,29 @@
 import { useState } from 'react';
 import Link from 'next/link';
 import Image from 'next/image';
-import { FaPhoneAlt } from 'react-icons/fa';
+import { FaPhoneAlt, FaWhatsapp } from 'react-icons/fa';
 import PhoneCallLink from '../PhoneCallLink';
+
+const navigation = [
+	{ label: 'Home', href: '/' },
+	{ label: 'About Us', href: '/about-us' },
+	{ label: 'Services', href: '/services' },
+	{ label: 'Industries', href: '/#industries' },
+	{ label: 'Projects', href: '/#projects' },
+	{ label: 'Contact', href: '/contact-us' },
+];
 
 const MainNav = () => {
 	const [menuOpen, setMenuOpen] = useState(false);
-
 	const closeMenu = () => setMenuOpen(false);
 
 	return (
 		<div className='primary-navigation'>
-			<Link className='site-branding' href='/' aria-label='Shree Security Camera home' onClick={closeMenu}>
+			<Link
+				className='site-branding'
+				href='/'
+				aria-label='Shree Security Camera home'
+				onClick={closeMenu}>
 				<Image
 					className='logo-img'
 					width={220}
@@ -22,6 +34,7 @@ const MainNav = () => {
 					alt='Shree Security Camera'
 				/>
 			</Link>
+
 			<button
 				className='mobile-menu-toggle'
 				type='button'
@@ -33,27 +46,47 @@ const MainNav = () => {
 				<span />
 				<span />
 			</button>
+
 			<nav
 				id='primary-menu'
 				className={`primary-menu${menuOpen ? ' is-open' : ''}`}
 				aria-label='Main navigation'>
-				<Link href='/' onClick={closeMenu}>Home</Link>
-				<Link href='/about-us' onClick={closeMenu}>About</Link>
-				<Link href='/services' onClick={closeMenu}>Services</Link>
-				<div className='nav-dropdown'>
-					<span className='nav-dropdown-label'>Areas served</span>
-					<div className='nav-dropdown-menu'>
-						<Link href='/services/delhi' onClick={closeMenu}>Delhi</Link>
-						<Link href='/services/noida' onClick={closeMenu}>Noida</Link>
-						<Link href='/services/gurgaon' onClick={closeMenu}>Gurgaon</Link>
-						<Link href='/services/faridabad' onClick={closeMenu}>Faridabad</Link>
-					</div>
+				{navigation.map((item) => (
+					<Link key={item.label} href={item.href} onClick={closeMenu}>
+						{item.label}
+					</Link>
+				))}
+				<div className='mobile-nav-actions'>
+					<PhoneCallLink className='mobile-nav-phone'>
+						<FaPhoneAlt aria-hidden='true' /> +91 9015704448
+					</PhoneCallLink>
+					<a
+						className='mobile-nav-whatsapp'
+						href='https://wa.me/919015704448'
+						target='_blank'
+						rel='noopener noreferrer'>
+						<FaWhatsapp aria-hidden='true' /> WhatsApp us
+					</a>
 				</div>
-				<Link href='/contact-us' onClick={closeMenu}>Contact</Link>
 			</nav>
-			<PhoneCallLink className='header-call-button'>
-				<FaPhoneAlt aria-hidden='true' /> Call us
-			</PhoneCallLink>
+
+			<div className='header-actions'>
+				<PhoneCallLink className='header-phone'>
+					<FaPhoneAlt aria-hidden='true' />
+					<span>+91 9015704448</span>
+				</PhoneCallLink>
+				<a
+					className='header-whatsapp'
+					href='https://wa.me/919015704448'
+					target='_blank'
+					rel='noopener noreferrer'
+					aria-label='Chat with Shree Security Camera on WhatsApp'>
+					<FaWhatsapp aria-hidden='true' />
+				</a>
+				<Link className='header-quote-button' href='/#contact-form'>
+					Get Free Quote
+				</Link>
+			</div>
 		</div>
 	);
 };

@@ -5,7 +5,7 @@ import PhoneCallLink from '../../../../components/common/PhoneCallLink';
 export const metadata = {
 	title: 'Office Access Control in Gurgaon | Biometric & Smart Entry',
 	description:
-		'Office access control in Gurgaon for workplaces, startups, and commercial buildings. Get biometric, RFID, and smart entry systems installed by experts.',
+		'Compare biometric and RFID access control options for Gurgaon offices. Discuss entry points, user permissions and compatibility with existing door hardware.',
 	alternates: {
 		canonical:
 			'https://www.shreesecuritycamera.com/services/gurgaon/office-access-control',
@@ -31,9 +31,10 @@ export default function GurgaonOfficeAccessControlPage() {
 								</p>
 								<h1 className='mb-3'>Office Access Control in Gurgaon</h1>
 								<p className='lead text-muted'>
-									Improve office security and manage visitor access with
-									biometric readers, RFID-based door access, and centralized
-									entry systems designed for Gurgaon businesses.
+									Plan office entry around the doors that need controlled
+									access, the people who use them and how permissions should be
+									managed. Biometric and RFID options depend on the selected
+									readers and compatible door hardware.
 								</p>
 								<div className='d-flex justify-content-center gap-2 flex-wrap'>
 									<Link
@@ -51,12 +52,12 @@ export default function GurgaonOfficeAccessControlPage() {
 						</div>
 						<div className='row g-4'>
 							<div className='col-lg-8'>
-								<h2>Access systems that fit business needs</h2>
+								<h2>Questions to resolve before choosing a system</h2>
 								<ul>
-									<li>Biometric attendance and lock system</li>
-									<li>RFID and smart card entry</li>
-									<li>Visitor management and security alerts</li>
-									<li>Integration with CCTV and alarm systems</li>
+									<li>Which doors need controlled entry?</li>
+									<li>Will users authenticate by card, fingerprint or another supported method?</li>
+									<li>Who will add users and update access permissions?</li>
+									<li>Does the selected reader work with your existing lock and door setup?</li>
 								</ul>
 							</div>
 							<div className='col-lg-4'>
@@ -66,8 +67,7 @@ export default function GurgaonOfficeAccessControlPage() {
 										<PhoneCallLink>+91 9015704448</PhoneCallLink>
 									</p>
 									<p className='text-muted mb-3'>
-										Let us recommend the right security setup for your office
-										layout.
+										Discuss entry points, user access and equipment compatibility for your office.
 									</p>
 									<Link
 										href='/contact-us'

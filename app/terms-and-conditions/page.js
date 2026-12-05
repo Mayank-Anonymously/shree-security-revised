@@ -58,19 +58,19 @@ export default function TermsPage() {
 
 									<h2>4. Payments and cancellation</h2>
 									<p>
-										Payment terms will be provided in the quotation. We may
-										require a deposit to secure booking. Cancellation fees may
-										apply if appointments are cancelled without reasonable
-										notice.
+										Payment schedules, booking conditions and cancellation terms,
+										if applicable, will be stated in the written quotation or
+										service agreement. Please review those details before
+										confirming an appointment or service.
 									</p>
 
 									<h2>5. Warranty and liability</h2>
 									<p>
-										We supply products under their manufacturer warranties. Our
-										installation work is covered by a limited workmanship
-										warranty as specified in your service agreement. We are not
-										liable for indirect, incidental or consequential losses
-										beyond the scope of our direct obligations.
+										Product warranty terms depend on the selected equipment and
+										manufacturer. Any applicable installation or service
+										coverage will be described in the written quotation or
+										service agreement. Nothing in these terms limits rights that
+										cannot be excluded under applicable law.
 									</p>
 
 									<h2>6. Intellectual property</h2>
@@ -117,7 +117,7 @@ export default function TermsPage() {
 									</p>
 
 									<p className='text-muted small'>
-										Last updated: September 2026
+										Last updated: December 2026
 									</p>
 								</article>
 							</div>

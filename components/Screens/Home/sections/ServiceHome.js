@@ -1,138 +1,103 @@
-'use client';
-
-import dynamic from 'next/dynamic';
-import 'slick-carousel/slick/slick.css';
-import 'slick-carousel/slick/slick-theme.css';
-import { BsBank2 } from 'react-icons/bs';
-import { GiCctvCamera } from 'react-icons/gi';
-import { MdBroadcastOnHome } from 'react-icons/md';
-import { MdCorporateFare } from 'react-icons/md';
-import { BsFillBuildingsFill } from 'react-icons/bs';
-const Slider = dynamic(() => import('react-slick'), { ssr: false });
+import Image from 'next/image';
+import Link from 'next/link';
+import {
+	FaBell,
+	FaCamera,
+	FaFingerprint,
+	FaKey,
+	FaLock,
+	FaVideo,
+} from 'react-icons/fa';
 
 const serviceItems = [
 	{
-		image: 'images/homepage-1/service/service-03.jpg',
-		icon: <MdBroadcastOnHome />,
+		image: '/images/homepage-1/service/service-02.jpg',
+		icon: FaCamera,
 		title: 'CCTV Camera Installation',
-		shortDesc:
-			'Professional CCTV installation for homes, offices, shops, schools, and commercial properties across Noida, Gurgaon, and Faridabad.',
+		description:
+			'Plan camera placement, recording and viewing options around your key entrances and activity areas.',
 		link: '/services/cctv-installation',
 	},
 	{
-		image: 'images/homepage-1/service/service-04.jpg',
-		icon: <GiCctvCamera />,
-		title: 'Biometric & Access Control',
-		shortDesc:
-			'Secure your premises with biometric attendance, RFID access, and smart entry systems built for controlled access and employee safety.',
+		image: '/images/security-solutions/biometric-attendance.jpg',
+		icon: FaFingerprint,
+		title: 'Biometric Attendance Systems',
+		description:
+			'Compare attendance readers based on your team size, workflow and reporting needs.',
 		link: '/services/biometric-machine',
 	},
 	{
-		image: 'images/homepage-1/service/service-05.jpg',
-		icon: <BsBank2 />,
-		title: 'Electronic Door Lock',
-		shortDesc:
-			'Upgrade to smart and secure locking systems for homes, offices, and storefronts with keyless convenience and stronger access control.',
+		image: '/images/security-solutions/access-control-terminal.jpg',
+		icon: FaKey,
+		title: 'Access Control Systems',
+		description:
+			'Plan managed entry for selected doors with reader and credential options matched to your site.',
+		link: '/services/access-control-system',
+	},
+	{
+		image: '/images/security-solutions/electronic-door-lock.jpg',
+		icon: FaLock,
+		title: 'Electronic Door Locks',
+		description:
+			'Compare keyless entry options based on door compatibility and how access is managed.',
 		link: '/services/electronic-door-lock',
 	},
 	{
-		image: 'images/homepage-1/service/service-01.jpg',
-		icon: <MdCorporateFare />,
-		title: 'Video Door Phone',
-		shortDesc:
-			'See and speak with visitors before opening the door with modern video door phones for apartments, villas, and office entrances.',
+		image: '/images/security-solutions/video-door-phone.jpg',
+		icon: FaVideo,
+		title: 'Video Door Phones',
+		description:
+			'Screen visitors at the entrance; indoor stations and connectivity depend on the selected model.',
 		link: '/services/video-door-phone',
 	},
 	{
-		image: 'images/homepage-1/service/service-02.jpg',
-		icon: <BsFillBuildingsFill />,
-		title: 'Security Alarm & Fire Alarm',
-		shortDesc:
-			'Protect your property with smart alarm systems, intruder detection, and fire alarm solutions for a safer residential or business environment.',
+		image: '/images/security-solutions/security-alarm-keypad.jpg',
+		icon: FaBell,
+		title: 'Security & Fire Alarm Systems',
+		description:
+			'Plan sensors and alerts for areas you want to monitor; fire detection is assessed separately.',
 		link: '/services/security-alarm-panel',
 	},
 ];
 
-const sliderSettings = {
-	dots: true,
-	arrows: false,
-	infinite: true,
-	speed: 500,
-	slidesToShow: 4,
-	slidesToScroll: 1,
-	cssEase: 'linear',
-	responsive: [
-		{
-			breakpoint: 1024,
-			settings: { slidesToShow: 3 },
-		},
-		{
-			breakpoint: 768,
-			settings: { slidesToShow: 2 },
-		},
-		{
-			breakpoint: 480,
-			settings: { slidesToShow: 1 },
-		},
-	],
-};
-
-const ServiceHome = () => {
-	return (
-		<section className='section-xl service-one_bg'>
-			<div className='container-fluid'>
-				<div className='service-one-top_area'>
-					<div className='pbmit-heading-subheading animation-style2'>
-						<h4 className='pbmit-subtitle'>Services</h4>
-						<h2 className='pbmit-title'>What We Do</h2>
-					</div>
-					<a
-						className='pbmit-btn pbmit-btn-outline'
-						href='/services'>
-						<span>Show All Service</span>
-					</a>
-				</div>
-
-				<Slider {...sliderSettings}>
-					{serviceItems.map((item, idx) => (
-						<div
-							className='slider-item'
-							key={idx}>
-							<div className='pbmit-service-style-1'>
-								<div className='pbminfotech-post-item'>
-									<div className='pbminfotech-post-item-inner'>
-										<div className='pbmit-service-image-wrapper'>
-											<div
-												className='pbmit-service-bg-image'
-												style={{ backgroundImage: `url(${item.image})` }}
-											/>
-										</div>
-										<div className='pbminfotech-box-content'>
-											<div className='pbmit-box-content-inner'>
-												<div className='pbmit-service-icon-wrapper'>
-													{item.icon}
-												</div>
-												<h3 className='pbmit-service-title'>
-													<a
-														href={item.link}
-														className='text-decoration-none'>
-														{item.title}
-													</a>
-												</h3>
-												<div className='pbmit-service-content'>
-													<p>{item.shortDesc}</p>
-												</div>
-											</div>
-										</div>
-									</div>
-								</div>
-							</div>
-						</div>
-					))}
-				</Slider>
+const ServiceHome = () => (
+	<section className='services-section' id='services' aria-labelledby='services-title'>
+		<div className='container'>
+			<div className='section-heading section-heading-left'>
+				<p className='section-eyebrow'>End-to-end security</p>
+				<h2 id='services-title'>Complete Security Solutions Under One Roof</h2>
+				<p>
+					Choose a single system or bring multiple layers together. We help you
+					understand what suits your property and how each option works.
+				</p>
 			</div>
-		</section>
-	);
-};
+			<div className='services-grid'>
+				{serviceItems.map((item) => {
+					const Icon = item.icon;
+					return (
+						<article className='premium-service-card' key={item.title}>
+							<Link className='service-card-image' href={item.link} tabIndex={-1} aria-hidden='true'>
+								<Image src={item.image} alt='' fill sizes='(max-width: 720px) 100vw, (max-width: 1100px) 50vw, 33vw' />
+							</Link>
+							<div className='service-card-body'>
+								<span className='service-card-icon'><Icon aria-hidden='true' /></span>
+								<h3><Link href={item.link}>{item.title}</Link></h3>
+								<p>{item.description}</p>
+								<Link className='service-card-link' href={item.link}>
+									Learn more <span aria-hidden='true'>→</span>
+								</Link>
+							</div>
+						</article>
+					);
+				})}
+			</div>
+			<div className='section-action'>
+				<Link className='site-button site-button-outline' href='/services'>
+					View all services
+				</Link>
+			</div>
+		</div>
+	</section>
+);
 
 export default ServiceHome;

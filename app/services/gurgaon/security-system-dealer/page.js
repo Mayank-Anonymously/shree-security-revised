@@ -5,7 +5,7 @@ import PhoneCallLink from '../../../../components/common/PhoneCallLink';
 export const metadata = {
 	title: 'Security System Dealer in Gurgaon | CCTV & Access Control',
 	description:
-		'Looking for a security system dealer in Gurgaon? We supply and install CCTV, burglar alarms, access control, biometric readers, and smart security systems.',
+		'Discuss CCTV, intrusion alarms, access control, biometric readers and installation options for your Gurgaon property.',
 	alternates: {
 		canonical:
 			'https://www.shreesecuritycamera.com/services/gurgaon/security-system-dealer',
@@ -13,7 +13,7 @@ export const metadata = {
 	openGraph: {
 		title: 'Security System Dealer in Gurgaon',
 		description:
-			'Trusted security system dealer in Gurgaon for CCTV, fire alarm, access control, and smart surveillance solutions.',
+			'Explore CCTV, access control and alarm system options for homes and businesses in Gurgaon.',
 		url: 'https://www.shreesecuritycamera.com/services/gurgaon/security-system-dealer',
 	},
 };
@@ -31,9 +31,8 @@ export default function GurgaonDealerPage() {
 								</p>
 								<h1 className='mb-3'>Security System Dealer in Gurgaon</h1>
 								<p className='lead text-muted'>
-									We are your local security system dealer in Gurgaon, offering
-									smart, reliable, and scalable security solutions for homes,
-									offices, retail stores, and commercial projects.
+									Discuss security equipment and installation options for
+									homes, offices, retail spaces and other properties in Gurgaon.
 								</p>
 								<div className='d-flex justify-content-center gap-2 flex-wrap'>
 									<Link
@@ -57,7 +56,7 @@ export default function GurgaonDealerPage() {
 									<li>Biometric and access-control systems</li>
 									<li>Security alarm and fire alarm solutions</li>
 									<li>Video door phones and intercoms</li>
-									<li>Installation, support, and annual maintenance</li>
+									<li>Installation and service options discussed for your system</li>
 								</ul>
 							</div>
 							<div className='col-lg-4'>

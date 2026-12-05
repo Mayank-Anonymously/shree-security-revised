@@ -5,7 +5,7 @@ import PhoneCallLink from '../../../../components/common/PhoneCallLink';
 export const metadata = {
 	title: 'Biometric Access Control in Noida | Fingerprint & Door Security',
 	description:
-		'Biometric access control in Noida for offices, institutions, and commercial spaces. Get fingerprint, face, and smart door access solutions with expert installation.',
+		'Compare biometric attendance and access-control options for Noida offices and institutions. Discuss users, entry points, reporting needs and data practices.',
 	alternates: {
 		canonical:
 			'https://www.shreesecuritycamera.com/services/noida/biometric-access-control',
@@ -13,7 +13,7 @@ export const metadata = {
 	openGraph: {
 		title: 'Biometric Access Control in Noida',
 		description:
-			'Install biometric access control and door security systems in Noida for safer entry management.',
+			'Plan biometric attendance or door-entry readers around your Noida property users and access requirements.',
 		url: 'https://www.shreesecuritycamera.com/services/noida/biometric-access-control',
 	},
 };
@@ -31,9 +31,9 @@ export default function NoidaBiometricPage() {
 								</p>
 								<h1 className='mb-3'>Biometric Access Control in Noida</h1>
 								<p className='lead text-muted'>
-									Secure your office, school, or facility with biometric access
-									control, fingerprint readers, and smart door security systems
-									tailored for Noida businesses.
+									Compare biometric readers for attendance, door access or both
+									at offices, schools and other workplaces in Noida. The right
+									setup depends on user count, entry points and reporting needs.
 								</p>
 								<div className='d-flex justify-content-center gap-2 flex-wrap'>
 									<Link
@@ -51,12 +51,12 @@ export default function NoidaBiometricPage() {
 						</div>
 						<div className='row g-4'>
 							<div className='col-lg-8'>
-								<h2>Why it matters</h2>
+								<h2>Plan around your team and access points</h2>
 								<ul>
-									<li>Prevent unauthorized access and visitor misuse</li>
-									<li>Track attendance and employee movement</li>
-									<li>Improve safety for offices, schools, and factories</li>
-									<li>Integrate with CCTV and alarm systems</li>
+								<li>Decide whether attendance, door access or both are needed</li>
+								<li>Estimate users, entry points and administrator roles</li>
+								<li>Check compatibility with existing doors and software</li>
+								<li>Set clear privacy and data-retention practices for biometric records</li>
 								</ul>
 							</div>
 							<div className='col-lg-4'>
@@ -66,8 +66,7 @@ export default function NoidaBiometricPage() {
 										<PhoneCallLink>+91 9015704448</PhoneCallLink>
 									</p>
 									<p className='text-muted mb-3'>
-										Talk with our security specialists about the right access
-										system for your space.
+										Discuss reader options, door compatibility and attendance needs for your site.
 									</p>
 									<Link
 										href='/contact-us'

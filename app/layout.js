@@ -1,15 +1,10 @@
 import Script from 'next/script';
-import { Geist, Geist_Mono } from 'next/font/google';
+import { Geist } from 'next/font/google';
 import FloatingContactButtons from '../components/common/FloatingContactButtons';
 import './globals.css';
 
 const geistSans = Geist({
 	variable: '--font-geist-sans',
-	subsets: ['latin'],
-});
-
-const geistMono = Geist_Mono({
-	variable: '--font-geist-mono',
 	subsets: ['latin'],
 });
 
@@ -24,7 +19,7 @@ export const metadata = {
 		template: '%s | Shree Security Camera',
 	},
 	description:
-		'Shree Security Camera provides CCTV camera installation, access control, burglar alarm systems, and smart security solutions across Delhi NCR.',
+		'Explore CCTV, surveillance, access control and electronic security solutions for homes and businesses across Delhi NCR. Get a free consultation.',
 
 	alternates: {
 		canonical: 'https://www.shreesecuritycamera.com',
@@ -67,11 +62,6 @@ export default function RootLayout({ children }) {
 				<Script
 					strategy='afterInteractive'
 					src='https://www.googletagmanager.com/gtm.js?id=GT-P366M2NQ'
-				/>
-				<Script
-					strategy='afterInteractive'
-					type='text/javascript'
-					src='https://widget.trustpilot.com/bootstrap/v5/tp.widget.bootstrap.min.js'
 				/>
 				<Script
 					strategy='afterInteractive'
@@ -131,7 +121,7 @@ export default function RootLayout({ children }) {
 					}}
 				/>
 			</head>
-			<body className={`${geistSans.variable} ${geistMono.variable}`}>
+			<body className={geistSans.variable}>
 				{gtmId ? (
 					<noscript>
 						<iframe

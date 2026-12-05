@@ -35,15 +35,13 @@ export default function PrivacyPolicy() {
 
 									<h2>1. Information we collect</h2>
 									<p>
-										We collect information you provide directly when you contact
-										us (for example, via the contact form, phone, email, or
-										chat). This may include name, address, phone number, email
-										address, company name, and details about the property where
-										services are requested. We also collect technical
-										information automatically when you visit our site (IP
-										address, browser type, pages visited, referring URL, and
-										device information) through standard server logs and
-										analytic tools.
+										When you contact us or submit the website form, we collect
+										the details you provide, such as your name, phone number,
+										city, property type, requested service and message. Email
+										or phone enquiries may include additional information you
+										choose to share. We also receive technical information when
+										you visit the site, such as browser and page-usage data,
+										through server logs and analytics tools.
 									</p>
 
 									<h2>2. How we use your information</h2>
@@ -76,11 +74,10 @@ export default function PrivacyPolicy() {
 									<h2>5. Sharing and disclosure</h2>
 									<p>
 										We do not sell personal information. We may share data with
-										service providers who support our operations (for example
-										CRM, email, payment processors) under confidentiality
-										obligations. We may also disclose information to comply with
-										legal obligations, protect rights and safety, or in
-										connection with a business sale or re-organization.
+										service providers that help deliver inquiry emails and
+										operate website analytics. We may also disclose information
+										to comply with legal obligations or protect rights and
+										safety.
 									</p>
 
 									<h2>6. Third-party services and links</h2>
@@ -142,7 +139,7 @@ export default function PrivacyPolicy() {
 									</ul>
 
 									<p className='text-muted small'>
-										Last updated: September 2026
+										Last updated: December 2026
 									</p>
 								</article>
 							</div>

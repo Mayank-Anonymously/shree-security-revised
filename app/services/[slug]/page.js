@@ -6,7 +6,7 @@ import LeadForm from '../../../components/common/LeadForm';
 import PhoneCallLink from '../../../components/common/PhoneCallLink';
 import JsonFile from '../../../utils/servicesJson/file.json';
 
-const serviceCities = ['Noida', 'Gurgaon', 'Faridabad'];
+const serviceCities = ['Delhi', 'Noida', 'Gurgaon', 'Faridabad'];
 
 export async function generateStaticParams() {
 	return JsonFile.map((item) => ({ slug: item.slug }));
@@ -20,13 +20,14 @@ export async function generateMetadata({ params }) {
 		return {};
 	}
 
-	const title = `${service.title} in Noida, Gurgaon & Faridabad`;
-	const description = `Explore ${service.title.toLowerCase()} options for homes and businesses in Noida, Gurgaon, and Faridabad. Discuss your site requirements, installation planning, and system choices with Shree Security Camera.`;
+	const title = `${service.title} in Delhi NCR`;
+	const description = `${service.summary} Discuss options for your residential or commercial property across Delhi NCR.`;
 
 	return {
 		title,
 		description,
 		keywords: [
+			`${service.title} in Delhi`,
 			`${service.title} in Noida`,
 			`${service.title} in Gurgaon`,
 			`${service.title} in Faridabad`,
@@ -53,28 +54,13 @@ export default async function ServiceDetailPage({ params }) {
 		notFound();
 	}
 
-	const serviceDescription = service.content;
-
-	const faqs = [
-		{
-			question: `What is included in ${service.title.toLowerCase()} installation?`,
-			answer: `Our ${service.title.toLowerCase()} service includes site assessment, product recommendation, installation, testing, and basic setup guidance for homes and businesses across Delhi NCR.`,
-		},
-		{
-			question: `Do you serve Noida, Gurgaon, and Faridabad for ${service.title.toLowerCase()}?`,
-			answer: `Yes. We provide ${service.title.toLowerCase()} services in Noida, Gurgaon, and Faridabad for residential, commercial, and industrial properties.`,
-		},
-		{
-			question: `How do I get a quote for ${service.title.toLowerCase()}?`,
-			answer: `Contact our team with your property size and security needs. We can schedule a site visit or provide a recommendation based on your requirement and location.`,
-		},
-	];
+	const faqs = service.faqs;
 
 	const schema = [
 		{
 			'@context': 'https://schema.org',
 			'@type': 'Service',
-			name: `${service.title} in Noida, Gurgaon & Faridabad`,
+			name: `${service.title} in Delhi NCR`,
 			serviceType: service.title,
 			provider: {
 				'@type': 'Organization',
@@ -82,7 +68,7 @@ export default async function ServiceDetailPage({ params }) {
 				url: 'https://www.shreesecuritycamera.com',
 			},
 			areaServed: serviceCities,
-			description: `Professional ${service.title.toLowerCase()} services for residential and commercial projects in Noida, Gurgaon, and Faridabad.`,
+			description: `${service.summary} Discuss options for residential and commercial properties across Delhi NCR.`,
 			url: `https://www.shreesecuritycamera.com/services/${service.slug}`,
 		},
 		{
@@ -133,18 +119,16 @@ export default async function ServiceDetailPage({ params }) {
 								</nav>
 
 								<h1 className='mb-3'>
-									{service.title} in Noida, Gurgaon & Faridabad
+									{service.title} in Delhi NCR
 								</h1>
 								<p className='lead text-muted'>
-									Protect your property with professional{' '}
-									{service.title.toLowerCase()} solutions designed for homes,
-									offices, schools, banks, retail spaces, and commercial
-									properties across Delhi NCR.
+									{service.summary} Our team can discuss suitable options for
+									your property across Delhi NCR.
 								</p>
 
 								<div
 									className='service-content mt-4'
-									dangerouslySetInnerHTML={{ __html: serviceDescription }}
+									dangerouslySetInnerHTML={{ __html: service.content }}
 								/>
 
 								<div className='mt-5 p-4 rounded-4 bg-light'>
@@ -163,21 +147,14 @@ export default async function ServiceDetailPage({ params }) {
 
 								<div className='mt-5'>
 									<h2 className='mb-3'>
-										Why choose our {service.title.toLowerCase()} service?
+										Plan the right setup for your property
 									</h2>
 									<p className='text-muted'>
-										We help property owners install practical and reliable
-										security systems that fit their budget, site conditions, and
-										operational requirements. Our approach focuses on accurate
-										placement, reliable equipment, and clean installation
-										standards so your property remains protected without
-										unnecessary complexity.
-									</p>
-									<p className='text-muted mb-0'>
-										Whether you need a single-entry security upgrade or a full
-										business-wide monitoring setup, our team ensures your
-										security investment is tailored to your property and
-										long-term goals.
+										Recommendations depend on the property layout, how the
+										space is used and the equipment selected. Share your
+										requirements with us to discuss suitable options, expected
+										installation scope and any compatibility questions before
+										you decide.
 									</p>
 								</div>
 
@@ -228,7 +205,7 @@ export default async function ServiceDetailPage({ params }) {
 									<p className='fw-bold mb-2'>
 										<PhoneCallLink>+91 9015704448</PhoneCallLink>
 									</p>
-									<p className='mb-3'>Support@shreesecuritycamera.com</p>
+									<p className='mb-3'>support@shreesecuritycamera.com</p>
 									<Link
 										href='/contact-us'
 										className='btn btn-primary w-100 text-decoration-none'>

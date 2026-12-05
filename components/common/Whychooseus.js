@@ -1,56 +1,60 @@
-import Link from 'next/link';
 import Image from 'next/image';
+import Link from 'next/link';
+import {
+	FaCheckCircle,
+	FaClipboardCheck,
+	FaHeadset,
+	FaMapMarkedAlt,
+	FaSlidersH,
+	FaTools,
+} from 'react-icons/fa';
 
-const servicePrinciples = [
-	{
-		title: 'Plan coverage first',
-		text: 'Think through entrances, movement paths and lighting before deciding where cameras or sensors should go.',
-	},
-	{
-		title: 'Keep operation simple',
-		text: 'Choose a system your household or staff can comfortably use to view footage and manage access.',
-	},
-	{
-		title: 'Consider the full setup',
-		text: 'Recording, storage, network coverage, power and cabling all matter alongside the devices themselves.',
-	},
-	{
-		title: 'Ask about support',
-		text: 'Understand what installation includes, how handover works and who to contact if you need assistance later.',
-	},
+const reasons = [
+	{ icon: FaTools, title: 'Experienced installation team' },
+	{ icon: FaCheckCircle, title: 'Quality security equipment' },
+	{ icon: FaClipboardCheck, title: 'Professional site surveys' },
+	{ icon: FaSlidersH, title: 'Solutions tailored to your site' },
+	{ icon: FaHeadset, title: 'After-sales support' },
+	{ icon: FaMapMarkedAlt, title: 'Service across Delhi NCR' },
 ];
 
 const Whychooseus = () => (
-	<section className='service-principles-section'>
+	<section className='why-us-section' id='about'>
 		<div className='container'>
-			<div className='service-principles-layout'>
-				<div className='service-principles-image'>
+			<div className='why-us-layout'>
+				<div className='why-us-visual'>
 					<Image
-						src='/images/homepage-1/security.png'
-						className='img-fluid'
-						alt='Security camera overlooking a property'
-						width={760}
-						height={600}
+						src='/images/security-solutions/cctv-camera-closeup.jpg'
+						alt='CCTV camera mounted beneath a building eave'
+						fill
+						sizes='(max-width: 900px) 100vw, 48vw'
 					/>
+					<div className='why-us-image-caption'>
+						<span className='caption-icon'><FaCheckCircle aria-hidden='true' /></span>
+						<div>
+							<strong>Planned for your property</strong>
+							<span>Thoughtful coverage. Clear handover.</span>
+						</div>
+					</div>
 				</div>
-				<div>
-					<p className='section-eyebrow'>Make an informed choice</p>
-					<h2>Security is more than choosing a camera.</h2>
-					<p className='section-intro'>
-						A reliable setup depends on how your space is used, how long
-						recordings are needed and who will manage the system. Consider these
-						points when comparing solutions.
+				<div className='why-us-copy'>
+					<p className='section-eyebrow'>Why Shree Security Camera</p>
+					<h2>Security You Can Trust. Technology You Can Depend On.</h2>
+					<p>
+						Good security is more than equipment. We help you think through
+						coverage, installation and everyday use, then support you in
+						choosing a system that fits the site.
 					</p>
-					<div className='principles-grid'>
-						{servicePrinciples.map((item) => (
-							<article className='principle-card' key={item.title}>
-								<h3>{item.title}</h3>
-								<p>{item.text}</p>
-							</article>
+					<div className='why-us-reasons'>
+						{reasons.map(({ icon: Icon, title }) => (
+							<div className='why-us-reason' key={title}>
+								<Icon aria-hidden='true' />
+								<span>{title}</span>
+							</div>
 						))}
 					</div>
-					<Link className='site-text-link' href='/contact-us'>
-						Discuss your requirements <span aria-hidden='true'>→</span>
+					<Link className='site-button site-button-outline' href='/about-us'>
+						About our approach
 					</Link>
 				</div>
 			</div>

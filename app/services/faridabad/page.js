@@ -1,6 +1,7 @@
 import Link from 'next/link';
 import Script from 'next/script';
 import Screen from '../../../components/common/Screen';
+import PhoneCallLink from '../../../components/common/PhoneCallLink';
 import JsonFile from '../../../utils/servicesJson/file.json';
 
 export const metadata = {
@@ -46,35 +47,17 @@ const faqs = [
 const schema = [
 	{
 		'@context': 'https://schema.org',
-		'@type': 'LocalBusiness',
-		name: 'Shree Security Camera',
+		'@type': 'Service',
+		name: 'Security installation services in Faridabad',
 		description:
 			'Security installation services in Faridabad, including CCTV systems, video door phones, biometric access control, and alarm systems.',
-		telephone: '+91 9015704448',
-		email: 'support@shreesecuritycamera.com',
+		serviceType: 'CCTV, access control, biometric, video door phone, and alarm installation',
+		provider: {
+			'@type': 'Organization',
+			name: 'Shree Security Camera',
+		},
 		url: 'https://www.shreesecuritycamera.com',
 		areaServed: ['Faridabad', 'Delhi NCR'],
-		address: {
-			'@type': 'PostalAddress',
-			addressLocality: 'Faridabad',
-			addressRegion: 'Haryana',
-			addressCountry: 'IN',
-		},
-		priceRange: '$$',
-		makesOffer: [
-			{
-				'@type': 'Offer',
-				itemOffered: { '@type': 'Service', name: 'CCTV Installation' },
-			},
-			{
-				'@type': 'Offer',
-				itemOffered: { '@type': 'Service', name: 'Video Door Phone' },
-			},
-			{
-				'@type': 'Offer',
-				itemOffered: { '@type': 'Service', name: 'Biometric Access Control' },
-			},
-		],
 	},
 	{
 		'@context': 'https://schema.org',
@@ -105,12 +88,21 @@ export default function FaridabadServicePage() {
 									Trusted Security Installations in Faridabad
 								</h1>
 								<p className='lead text-muted'>
-									We help homes, businesses, and institutions in Faridabad
-									protect people, property, and operations with dependable
-									surveillance, access control, and alarm systems. Our solutions
-									are designed for modern residential and commercial demands
-									across the city.
+									Compare CCTV, access, entry and alarm options for homes,
+									workplaces, schools and industrial properties in Faridabad.
+									Your site layout and the areas you want to cover guide the
+									system discussion.
 								</p>
+								<div className='d-flex justify-content-center gap-2 flex-wrap'>
+									<PhoneCallLink className='btn btn-outline-primary text-decoration-none'>
+										Call +91 9015704448
+									</PhoneCallLink>
+									<Link
+										href='/contact-us'
+										className='btn btn-primary text-decoration-none'>
+										Request a consultation
+									</Link>
+								</div>
 							</div>
 						</div>
 
@@ -123,7 +115,7 @@ export default function FaridabadServicePage() {
 										<div className='card-body p-4'>
 											<h2 className='h5 mb-3'>{service.title}</h2>
 											<p className='text-muted mb-3'>
-												Installation and support across Faridabad.
+												{service.summary}
 											</p>
 											<Link
 												href={`/services/${service.slug}`}
@@ -140,20 +132,17 @@ export default function FaridabadServicePage() {
 							<div className='col-lg-12'>
 								<div className='bg-light rounded-4 p-4 p-lg-5'>
 									<h2 className='mb-3'>
-										Security solutions for Faridabad properties
+										Plan a system for your Faridabad property
 									</h2>
 									<p className='text-muted'>
-										Faridabad continues to grow as a residential and industrial
-										hub, which means property owners need dependable security
-										solutions that keep pace with fast-moving urban development.
-										Our team helps you secure entry points, monitor open spaces,
-										and protect vulnerable areas with systems designed for both
-										homes and commercial setups.
+										Independent homes, shared residential entrances, shops and
+										industrial sites each have different areas to monitor and
+										access needs. Camera positions, lighting, wiring routes and
+										the selected equipment can all affect the final plan.
 									</p>
 									<p className='text-muted mb-0'>
-										We install systems that improve visibility, deter threats,
-										and make it easier to manage people, vehicles, and access
-										on-site.
+										Share the type of property and your priorities with us to
+										discuss suitable system options and installation scope.
 									</p>
 								</div>
 							</div>

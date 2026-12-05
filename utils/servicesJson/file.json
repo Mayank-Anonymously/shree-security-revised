@@ -1,32 +1,128 @@
 [
 	{
 		"id": 1,
-		"title": "CCTV Installation",
+		"title": "CCTV Camera Installation",
 		"slug": "cctv-installation",
-		"content": "<h2>Plan camera coverage around your property</h2><p>A useful CCTV system starts with deciding which areas need a clear view: entrances, reception points, parking areas, stock rooms or shared corridors. Camera position, lighting, network access and recording needs all affect the final setup.</p><h3>What to consider</h3><ul><li>Which entrances and activity areas need visibility?</li><li>Will cameras be used indoors, outdoors or both?</li><li>How will recordings be stored and who needs permission to view them?</li><li>Do you need remote viewing, and is the site network suitable?</li></ul><p>We can discuss camera placement, recorder or storage options, cabling and mobile viewing for homes, offices, shops and other properties. Equipment and coverage are selected to match the site and agreed requirements.</p>"
+		"summary": "Plan camera placement, recording and viewing options around your property's layout, lighting and coverage priorities.",
+		"content": "<h2>Plan camera coverage around your property</h2><p>A useful CCTV system starts with deciding which areas need a clear view: entrances, reception points, parking areas, stock rooms or shared corridors. Camera position, lighting, network access and recording needs all affect the final setup.</p><h3>What to consider</h3><ul><li>Which entrances and activity areas need visibility?</li><li>Will cameras be used indoors, outdoors or both?</li><li>How will recordings be stored and who needs permission to view them?</li><li>Do you need remote viewing, and is the site network suitable?</li></ul><p>We can discuss camera placement, recorder or storage options, cabling and mobile viewing for homes, offices, shops and other properties. Equipment and coverage are selected to match the site and agreed requirements.</p>",
+		"faqs": [
+			{
+				"question": "What affects CCTV camera placement?",
+				"answer": "Coverage priorities, entrances, lighting, mounting locations, cabling and the selected recording system all affect placement. A site review helps identify suitable positions."
+			},
+			{
+				"question": "Can I view CCTV cameras on my phone?",
+				"answer": "Remote viewing depends on the selected recorder or camera, network availability and setup. We can discuss compatible options for your property."
+			},
+			{
+				"question": "How many cameras will my property need?",
+				"answer": "The number depends on the layout, areas to cover and the level of detail needed. Share your floor plan or arrange a site review to discuss options."
+			}
+		]
 	},
 	{
 		"id": 2,
-		"title": "Electronic Door Lock",
+		"title": "Electronic Door Locks",
 		"slug": "electronic-door-lock",
-		"content": "<h2>Convenient entry with managed access</h2><p>Electronic door locks can provide keyless entry using options such as a PIN, card, fingerprint or mobile app, depending on the selected model. They can be useful where several people need access or physical keys are difficult to manage.</p><h3>Before choosing a lock</h3><ul><li>Check that the lock is compatible with your door and frame.</li><li>Decide how users will be added, changed or removed.</li><li>Understand what happens during a power or battery interruption.</li><li>Review manual override and emergency entry options.</li></ul><p>We help you compare suitable lock types for residential or business entrances and plan installation around the door, usage and access requirements.</p>"
+		"summary": "Compare keyless entry options based on door compatibility, how access is managed and the needs of your household or workplace.",
+		"content": "<h2>Convenient entry with managed access</h2><p>Electronic door locks can provide keyless entry using options such as a PIN, card, fingerprint or mobile app, depending on the selected model. They can be useful where several people need access or physical keys are difficult to manage.</p><h3>Before choosing a lock</h3><ul><li>Check that the lock is compatible with your door and frame.</li><li>Decide how users will be added, changed or removed.</li><li>Understand what happens during a power or battery interruption.</li><li>Review manual override and emergency entry options.</li></ul><p>We help you compare suitable lock types for residential or business entrances and plan installation around the door, usage and access requirements.</p>",
+		"faqs": [
+			{
+				"question": "Will an electronic lock fit my existing door?",
+				"answer": "Compatibility depends on the door, frame, lock type and dimensions. Confirming these details helps determine which models may suit the entrance."
+			},
+			{
+				"question": "What happens if the lock loses power?",
+				"answer": "Backup power and override methods vary by model. Review the manufacturer's instructions and available emergency-entry options before choosing a lock."
+			},
+			{
+				"question": "Can access be changed when a user no longer needs it?",
+				"answer": "Many models let an administrator update credentials, but the process depends on the lock. We can help compare user-management options."
+			}
+		]
 	},
 	{
 		"id": 3,
-		"title": "Biometric Machine",
+		"title": "Biometric Attendance Systems",
 		"slug": "biometric-machine",
-		"content": "<h2>Biometric attendance and access control</h2><p>Biometric terminals can help organizations record attendance or restrict entry to approved users. Fingerprint, face and other identification methods vary by device, so the right option depends on staff workflow, location and the way records need to be managed.</p><h3>Plan the system around your team</h3><ul><li>Estimate the number of users and entry points.</li><li>Decide whether the priority is attendance, door access or both.</li><li>Check how reports will be reviewed or exported.</li><li>Set clear processes for enrollment, user changes and device administration.</li></ul><p>We can discuss biometric devices, access readers and installation considerations for offices, schools, shops and other workplaces. Consider privacy and applicable workplace policies when collecting biometric information.</p>"
+		"summary": "Explore attendance and entry-reader options based on your team size, access points and reporting requirements.",
+		"content": "<h2>Biometric attendance and access control</h2><p>Biometric terminals can help organizations record attendance or restrict entry to approved users. Fingerprint, face and other identification methods vary by device, so the right option depends on staff workflow, location and the way records need to be managed.</p><h3>Plan the system around your team</h3><ul><li>Estimate the number of users and entry points.</li><li>Decide whether the priority is attendance, door access or both.</li><li>Check how reports will be reviewed or exported.</li><li>Set clear processes for enrollment, user changes and device administration.</li></ul><p>We can discuss biometric devices, access readers and installation considerations for offices, schools, shops and other workplaces. Consider privacy and applicable workplace policies when collecting biometric information.</p>",
+		"faqs": [
+			{
+				"question": "Can one biometric device manage both attendance and door access?",
+				"answer": "Some systems support both, while others are designed for one use. The right setup depends on the selected device, compatible software and door hardware."
+			},
+			{
+				"question": "What should we consider before collecting biometric data?",
+				"answer": "Review your organization's privacy policies, applicable requirements, enrollment process and data-retention practices before selecting a biometric system."
+			},
+			{
+				"question": "How do I choose a system for my team?",
+				"answer": "Consider user count, entry points, attendance workflows, reporting needs and how administrators will add or remove users."
+			}
+		]
 	},
 	{
 		"id": 4,
-		"title": "Video Door Phone",
-		"slug": "video-door-phone",
-		"content": "<h2>Check visitors before opening the door</h2><p>A video door phone lets occupants see and speak with a visitor at the entrance before deciding whether to grant access. Depending on the model, the system may include indoor monitors, a door camera, recording or app connectivity.</p><h3>Useful questions when selecting a system</h3><ul><li>How many entrances and indoor stations need to be connected?</li><li>Would a wired or wireless connection suit the property?</li><li>Is night-time visibility needed at the entrance?</li><li>Should the system work with an existing gate or access control setup?</li></ul><p>We help match video door phone options to homes, apartments and business entrances, taking the entrance layout and day-to-day use into account.</p>"
+		"title": "Access Control Systems",
+		"slug": "access-control-system",
+		"summary": "Plan managed entry for selected doors with reader, credential and lock options matched to your site.",
+		"content": "<h2>Manage access at selected entry points</h2><p>An access control system can allow or restrict entry at designated doors using credentials such as cards, PINs or biometric readers, depending on the selected equipment. The system should match the door hardware, number of users and way access permissions will be administered.</p><h3>Plan the system around your site</h3><ul><li>Identify doors that need controlled access.</li><li>Choose how users will authenticate and who will manage permissions.</li><li>Check compatibility with existing locks, doors and power.</li><li>Discuss whether attendance or other systems need to connect.</li></ul><p>We can discuss suitable readers and installation considerations for offices, schools, residential buildings and other properties. Integrations depend on compatible equipment and configuration.</p>",
+		"faqs": [
+			{
+				"question": "What credentials can an access control system use?",
+				"answer": "Available methods depend on the selected reader and controller. Options may include cards, PINs or biometric credentials."
+			},
+			{
+				"question": "Can access control work with my existing door lock?",
+				"answer": "Compatibility depends on the lock, door hardware, power and selected controller. Check the existing equipment before choosing a system."
+			},
+			{
+				"question": "Can I manage permissions for different users?",
+				"answer": "User and permission management depends on the selected system and software. Ask about administrator roles and how access changes are recorded."
+			}
+		]
 	},
 	{
 		"id": 5,
-		"title": "Security Alarm Panel",
+		"title": "Video Door Phones",
+		"slug": "video-door-phone",
+		"summary": "Choose a visitor-screening setup for your entrance, with indoor station and connectivity options suited to the property.",
+		"content": "<h2>Check visitors before opening the door</h2><p>A video door phone lets occupants see and speak with a visitor at the entrance before deciding whether to grant access. Depending on the model, the system may include indoor monitors, a door camera, recording or app connectivity.</p><h3>Useful questions when selecting a system</h3><ul><li>How many entrances and indoor stations need to be connected?</li><li>Would a wired or wireless connection suit the property?</li><li>Is night-time visibility needed at the entrance?</li><li>Should the system work with an existing gate or access control setup?</li></ul><p>We help match video door phone options to homes, apartments and business entrances, taking the entrance layout and day-to-day use into account.</p>",
+		"faqs": [
+			{
+				"question": "Can a video door phone connect to my mobile phone?",
+				"answer": "App connectivity is available on some models and depends on the product and network setup. We can discuss compatible options for your entrance."
+			},
+			{
+				"question": "Can I connect the system to a gate or existing access control?",
+				"answer": "Integration depends on the door phone, gate hardware and access system. Confirming the existing equipment helps determine compatibility."
+			},
+			{
+				"question": "Should I choose a wired or wireless video door phone?",
+				"answer": "The entrance layout, wiring access, network conditions and selected model affect the choice. A site review can help compare suitable options."
+			}
+		]
+	},
+	{
+		"id": 6,
+		"title": "Security & Fire Alarm Systems",
 		"slug": "security-alarm-panel",
-		"content": "<h2>Alarm systems for doors, windows and key areas</h2><p>An alarm system can use sensors and a control panel to alert occupants when a protected area is disturbed. The right design depends on the property layout, the risks you want to address and how the system should notify people.</p><h3>Plan before installation</h3><ul><li>Identify doors, windows and areas that need sensors.</li><li>Choose how the system will be armed and disarmed by users.</li><li>Decide who should receive an alert and what action they should take.</li><li>Ask whether a separate fire alarm system or integration is appropriate for the site.</li></ul><p>We can discuss alarm panels, intrusion sensors and suitable installation options for residential and business properties. Fire detection requirements should be assessed against the applicable building and safety rules.</p>"
+		"summary": "Plan alarm sensors, user controls and alert routing around the doors, windows and areas you want to monitor.",
+		"content": "<h2>Alarm systems for doors, windows and key areas</h2><p>An alarm system can use sensors and a control panel to alert occupants when a protected area is disturbed. The right design depends on the property layout, the risks you want to address and how the system should notify people.</p><h3>Plan before installation</h3><ul><li>Identify doors, windows and areas that need sensors.</li><li>Choose how the system will be armed and disarmed by users.</li><li>Decide who should receive an alert and what action they should take.</li><li>Ask whether a separate fire alarm system or integration is appropriate for the site.</li></ul><p>We can discuss alarm panels, intrusion sensors and suitable installation options for residential and business properties. Fire detection requirements should be assessed against the applicable building and safety rules.</p>",
+		"faqs": [
+			{
+				"question": "Which areas can an alarm system monitor?",
+				"answer": "Sensor placement depends on the property and the areas you want to monitor, such as selected doors, windows or interior spaces."
+			},
+			{
+				"question": "How are alarm alerts sent?",
+				"answer": "Alert options vary by panel and configuration. Discuss who should receive alerts and what communication methods are available for the selected system."
+			},
+			{
+				"question": "Is an intrusion alarm the same as a fire alarm?",
+				"answer": "They address different risks and may require separate equipment. Fire detection should be planned against applicable building and safety requirements."
+			}
+		]
 	}
 ]

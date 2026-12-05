@@ -50,7 +50,7 @@ const ContactContent = () => {
 							title='Call Us'>
 							<p>
 								Mobile:{' '}
-								<PhoneCallLink className='text-decoration-none text-black'>
+								<PhoneCallLink>
 									+91-9015704448
 								</PhoneCallLink>
 							</p>
@@ -59,9 +59,7 @@ const ContactContent = () => {
 							icon='fa-envelope'
 							title='Email Us'>
 							<p>
-								<a
-									href='mailto:support@shreesecuritycamera.com'
-									className='text-decoration-none text-black'>
+								<a href='mailto:support@shreesecuritycamera.com'>
 									support@shreesecuritycamera.com
 								</a>
 							</p>
@@ -100,14 +98,12 @@ const ContactContent = () => {
 									your property in Delhi or nearby areas.
 								</p>
 								<p className='mb-2'>
-									<PhoneCallLink className='text-decoration-none text-black fw-bold'>
+									<PhoneCallLink className='fw-bold'>
 										+91-9015704448
 									</PhoneCallLink>
 								</p>
 								<p className='mb-0'>
-									<a
-										href='mailto:support@shreesecuritycamera.com'
-										className='text-decoration-none text-black'>
+									<a href='mailto:support@shreesecuritycamera.com'>
 										support@shreesecuritycamera.com
 									</a>
 								</p>

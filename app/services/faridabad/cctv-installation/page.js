@@ -31,9 +31,9 @@ export default function FaridabadCctvPage() {
 								</p>
 								<h1 className='mb-3'>CCTV Installation in Faridabad</h1>
 								<p className='lead text-muted'>
-									We install durable and high-performance CCTV systems to secure
-									homes, businesses, and institutions across Faridabad with
-									trusted local support.
+									We help homes, businesses and institutions in Faridabad plan
+									CCTV coverage around their property, priority areas and
+									recording requirements.
 								</p>
 								<div className='d-flex justify-content-center gap-2 flex-wrap'>
 									<Link
@@ -51,17 +51,17 @@ export default function FaridabadCctvPage() {
 						</div>
 						<div className='row g-4 mt-4'>
 							<div className='col-lg-8'>
-								<h2>Our Faridabad CCTV packages include</h2>
+								<h2>Plan a CCTV system for your property</h2>
 								<ul>
-									<li>Camera site survey and design</li>
-									<li>Wired and wireless surveillance setup</li>
-									<li>Remote viewing and recording options, depending on the selected system</li>
-									<li>Maintenance, repair, and upgrades</li>
+									<li>Identify entrances and other areas that need coverage</li>
+									<li>Discuss cabling and equipment options for the site</li>
+									<li>Compare recording and remote viewing options by system</li>
+									<li>Confirm the installation scope and quote after a site review</li>
 								</ul>
 							</div>
 							<div className='col-lg-4'>
 								<aside className='bg-light rounded-4 p-4 shadow-sm'>
-									<h3 className='h4 mb-3'>Need it fast?</h3>
+									<h3 className='h4 mb-3'>Plan your installation</h3>
 									<p className='fw-bold mb-2'>
 										<PhoneCallLink>+91 9015704448</PhoneCallLink>
 									</p>
