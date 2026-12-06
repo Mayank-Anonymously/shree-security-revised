@@ -1,3 +1,4 @@
+import Script from 'next/script';
 import Screen from '../../components/common/Screen';
 import ContactContent from '../../components/Screens/Contact/sections/ContactContent';
 import TitleBar from '../../components/common/TitleBar';
@@ -21,6 +22,10 @@ export const metadata = {
 const ContactUs = () => {
 	return (
 		<Screen>
+			<Script
+				strategy='afterInteractive'
+				src='https://www.googletagmanager.com/gtm.js?id=GT-P366M2NQ'
+			/>
 			<TitleBar
 				page='Contact Us'
 				link='Home'

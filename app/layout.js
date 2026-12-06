@@ -62,10 +62,6 @@ export default function RootLayout({ children }) {
 				) : null}
 				<Script
 					strategy='afterInteractive'
-					src='https://www.googletagmanager.com/gtm.js?id=GT-P366M2NQ'
-				/>
-				<Script
-					strategy='afterInteractive'
 					src={`https://www.googletagmanager.com/gtag/js?id=${googleAdsId}`}
 				/>
 				<Script
