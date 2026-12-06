@@ -1,6 +1,7 @@
 import Script from 'next/script';
 import { Geist } from 'next/font/google';
 import FloatingContactButtons from '../components/common/FloatingContactButtons';
+import 'bootstrap/dist/css/bootstrap.min.css';
 import './globals.css';
 
 const geistSans = Geist({

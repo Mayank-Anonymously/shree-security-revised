@@ -1,6 +1,5 @@
 import Header from './Header';
 import Footer from './Footer';
-import 'bootstrap/dist/css/bootstrap.min.css';
 
 const Screen = ({ children }) => (
 	<div className='page-wrapper'>

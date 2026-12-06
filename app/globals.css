@@ -12807,6 +12807,10 @@ textarea:focus-visible {
 	color: #e8f1fa !important;
 }
 
+.page-content .text-dark {
+	color: #e8f1fa !important;
+}
+
 .page-content .btn-primary {
 	border-color: var(--site-blue);
 	background: var(--site-blue);
